@@ -57,6 +57,19 @@ jobs:
         run: |
           VIDEO_URL="https://github.com/${{ github.repository }}/releases/download/video-latest/video.mp4"
           echo "URL do vídeo: $VIDEO_URL"
+
+          # Ajuste os nomes dos campos conforme o seu render.json
+          PAYLOAD=$(jq -n \
+            --arg url "$VIDEO_URL" \
+            --arg run_id "${{ github.run_id }}" \
+            --arg titulo "$(jq -r '.titulo // .title // "Novo vídeo Resenha 1910"' public/render.json)" \
+            --arg legenda "$(jq -r '.legenda // .caption // ""' public/render.json)" \
+            --arg hashtags "$(jq -r '(.hashtags // []) | if type=="array" then join(" ") else . end' public/render.json)" \
+            '{url:$url, run_id:$run_id, titulo:$titulo, legenda:$legenda, hashtags:$hashtags}')
+
+          echo "Payload enviado ao n8n:"
+          echo "$PAYLOAD"
+
           curl --fail-with-body \
             --show-error \
             --location \
@@ -66,7 +79,8 @@ jobs:
             --max-time 120 \
             -X POST \
             -H "Content-Type: application/json" \
-            -d "{\"url\":\"$VIDEO_URL\",\"run_id\":\"${{ github.run_id }}\"}" \
+            -d "$PAYLOAD" \
             "https://chosen-jill-driven-planes.trycloudflare.com/webhook/f2e1f3af-8081-4a0c-9361-a26e8dd358c5"
+
       - name: Finalizado
         run: echo "Vídeo publicado e n8n avisado com sucesso."
