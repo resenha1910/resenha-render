@@ -1,34 +1,34 @@
 {
-  "title": "Corinthians: R$ 65 milhões para quitar transfer bans e salários",
+  "title": "Osmar Stabile pede licença da presidência do Corinthians",
   "headline": "",
-  "summary": "Corinthians antecipa R$ 65 milhões de receitas da FFU com a XP para quitar oito transfer bans e regularizar salários atrasados dos times masculino e feminino.",
-  "source": "Ge",
-  "cta": "Deixe seu like, comente sua opinião e siga o nosso perfil para mais notícias do Timão!",
-  "text": "Isso pode salvar o Corinthians de uma punição histórica! Faaala Fiel! O presidente eleito Sergio Janikian acertou com a XP uma antecipação de sessenta e cinco milhões de reais da FFU. O dinheiro vem da união Futebol Forte União. A verba vai para pagar os oito transfer bans em vigor. O montante também vai acertar os salários atrasados. É esperado que o dinheiro chegue ao clube nesta quinta ou sexta-feira. Janikian se reuniu com Guilherme Benchimol, fundador da XP. A reunião aconteceu na última terça-feira para negociar a liberação de valores. A XP ficou com trinta e cinco milhões da verba retida. O presidente eleito entrou como fiador na operação financeira. Ele colocou o próprio patrimônio pessoal como garantia para o negócio. A diretoria deve salários e direitos de imagem ao elenco masculino e feminino. Os atrasos também atingem os funcionários do clube. O volante André e o atacante Yuri Alberto já entraram na Justiça. O Corinthians tem oito transfer bans em vigor que totalizam vinte milhões de reais. A Fifa deu um ultimato para o clube pagar até trinta e um de dezembro. Caso contrário, o time perderia seis pontos no Campeonato Brasileiro. Deixe seu like, comente sua opinião e siga o nosso perfil para mais notícias do Timão!",
-  "narration": "Isso pode salvar o Corinthians de uma punição histórica! Faaala Fiel! O presidente eleito Sergio Janikian acertou com a XP uma antecipação de sessenta e cinco milhões de reais da FFU. O dinheiro vem da união Futebol Forte União. A verba vai para pagar os oito transfer bans em vigor. O montante também vai acertar os salários atrasados. É esperado que o dinheiro chegue ao clube nesta quinta ou sexta-feira. Janikian se reuniu com Guilherme Benchimol, fundador da XP. A reunião aconteceu na última terça-feira para negociar a liberação de valores. A XP ficou com trinta e cinco milhões da verba retida. O presidente eleito entrou como fiador na operação financeira. Ele colocou o próprio patrimônio pessoal como garantia para o negócio. A diretoria deve salários e direitos de imagem ao elenco masculino e feminino. Os atrasos também atingem os funcionários do clube. O volante André e o atacante Yuri Alberto já entraram na Justiça. O Corinthians tem oito transfer bans em vigor que totalizam vinte milhões de reais. A Fifa deu um ultimato para o clube pagar até trinta e um de dezembro. Caso contrário, o time perderia seis pontos no Campeonato Brasileiro. Deixe seu like, comente sua opinião e siga o nosso perfil para mais notícias do Timão!",
+  "summary": "Osmar Stabile se licencia da presidência do Corinthians para que Armando Mendonça comande o clube e a transição para a gestão de Sergio Janikian. A informação é do ge.",
+  "source": "ge",
+  "cta": "Deixe seu comentário sobre essa mudança e siga o canal para mais notícias do Timão!",
+  "text": "Mudança na presidência do Corinthians! Faaala Fiel! O presidente Osmar Stabile pediu afastamento do cargo nesta quinta-feira. O vice-presidente Armando Mendonça vai assumir o comando nos últimos vinte e um dias deste mandato. A licença ocorre a poucos dias do término da gestão, marcado para trinta e um de dezembro. O presidente eleito Sergio Janikian vai tomar posse em quatro de janeiro de dois mil e vinte e sete. Aliados apontam que a decisão melhora o processo de transição administrativa. O clube enfrenta graves pendências financeiras e atrasos salariais com o elenco. O ge informou que o Corinthians também soma oito transfer bans na Fifa. Sergio Janikian conseguiu negociar recursos para quitar essas dívidas urgentes. A gestão atual busca garantir a estabilidade institucional até o fim do mandato. Deixe seu comentário sobre essa mudança e siga o canal para mais notícias do Timão!",
+  "narration": "Mudança na presidência do Corinthians! Faaala Fiel! O presidente Osmar Stabile pediu afastamento do cargo nesta quinta-feira. O vice-presidente Armando Mendonça vai assumir o comando nos últimos vinte e um dias deste mandato. A licença ocorre a poucos dias do término da gestão, marcado para trinta e um de dezembro. O presidente eleito Sergio Janikian vai tomar posse em quatro de janeiro de dois mil e vinte e sete. Aliados apontam que a decisão melhora o processo de transição administrativa. O clube enfrenta graves pendências financeiras e atrasos salariais com o elenco. O ge informou que o Corinthians também soma oito transfer bans na Fifa. Sergio Janikian conseguiu negociar recursos para quitar essas dívidas urgentes. A gestão atual busca garantir a estabilidade institucional até o fim do mandato. Deixe seu comentário sobre essa mudança e siga o canal para mais notícias do Timão!",
   "keywords": [
     "Corinthians",
+    "Osmar Stabile",
+    "Armando Mendonça",
     "Sergio Janikian",
-    "XP",
-    "transfer ban",
-    "FFU",
-    "salários",
+    "Presidência",
+    "Transição",
     "Fifa",
-    "André",
-    "Yuri Alberto",
-    "futebol"
+    "Transfer ban",
+    "Salários atrasados",
+    "Notícias do Corinthians"
   ],
   "scenes": [
     {
       "sceneNumber": 1,
       "spriteId": "S1",
-      "text": "Isso pode salvar o Corinthians de uma punição histórica!",
-      "spriteDescription": "Escudo oficial do Corinthians centralizado, alto contraste, volume tridimensional",
+      "text": "Mudança na presidência do Corinthians!",
+      "spriteDescription": "Escudo oficial do Corinthians, volume 3D, alto contraste, preto, branco e cinza",
       "motionGraphics": {
         "enabled": true,
-        "type": "warning",
-        "description": "Destaca a chamada urgente",
-        "text": "Isso pode salvar o Corinthians",
+        "type": "emphasis",
+        "description": "Destaca a chamada da presidência",
+        "text": "Mudança na presidência do Corinthians!",
         "position": "center",
         "animation": "fade-in",
         "duration": 0.6,
@@ -41,14 +41,14 @@
       "sceneNumber": 2,
       "spriteId": "S2",
       "text": "Faaala Fiel!",
-      "spriteDescription": "Silhueta de torcedor do Corinthians com cachecol, braço levantado, rosto em sombra total",
+      "spriteDescription": "Mão fechada em punho com anel do Corinthians, gesto de comemoração",
       "motionGraphics": {
         "enabled": true,
         "type": "label",
         "description": "Saudação à torcida",
         "text": "Faaala Fiel!",
-        "position": "bottom",
-        "animation": "slide-up",
+        "position": "center",
+        "animation": "fade-in",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
@@ -58,26 +58,8 @@
     {
       "sceneNumber": 3,
       "spriteId": "S3",
-      "text": "O presidente eleito Sergio Janikian acertou com a XP uma antecipação de sessenta e cinco milhões de reais da FFU.",
-      "spriteDescription": "Sergio Janikian, terno preto, postura firme, braços cruzados, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "number-highlight",
-        "description": "Valor negociado",
-        "text": "sessenta e cinco milhões",
-        "position": "center",
-        "animation": "zoom",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "slow-zoom"
-    },
-    {
-      "sceneNumber": 4,
-      "spriteId": "S4",
-      "text": "O dinheiro vem da união Futebol Forte União.",
-      "spriteDescription": "Nota de dinheiro estilizada em preto e branco com detalhes em cinza, flutuando",
+      "text": "O presidente Osmar Stabile pediu afastamento do cargo nesta quinta-feira.",
+      "spriteDescription": "Osmar Stabile, terno formal escuro, postura séria, rosto em sombra total",
       "motionGraphics": {
         "enabled": false,
         "type": "none",
@@ -92,15 +74,15 @@
       "effect": "pan-right"
     },
     {
-      "sceneNumber": 5,
-      "spriteId": "S5",
-      "text": "A verba vai para pagar os oito transfer bans em vigor.",
-      "spriteDescription": "Documento oficial dobrado com carimbo circular, alto contraste, volume 3D",
+      "sceneNumber": 4,
+      "spriteId": "S4",
+      "text": "O vice-presidente Armando Mendonça vai assumir o comando nos últimos vinte e um dias deste mandato.",
+      "spriteDescription": "Armando Mendonça, camisa social cinza, braços cruzados, rosto em sombra total",
       "motionGraphics": {
         "enabled": true,
         "type": "number-highlight",
-        "description": "Quantidade de punições",
-        "text": "oito transfer bans",
+        "description": "Destaque para os dias finais",
+        "text": "vinte e um dias",
         "position": "center",
         "animation": "fade-in",
         "duration": 0.6,
@@ -110,17 +92,35 @@
       "effect": "push"
     },
     {
+      "sceneNumber": 5,
+      "spriteId": "S5",
+      "text": "A licença ocorre a poucos dias do término da gestão, marcado para trinta e um de dezembro.",
+      "spriteDescription": "Calendário de mesa minimalista, design moderno, preto e cinza",
+      "motionGraphics": {
+        "enabled": true,
+        "type": "number-highlight",
+        "description": "Destaca a data",
+        "text": "trinta e um de dezembro",
+        "position": "bottom",
+        "animation": "fade-in",
+        "duration": 0.6,
+        "accentColor": "red",
+        "elements": []
+      },
+      "effect": "slow-zoom"
+    },
+    {
       "sceneNumber": 6,
       "spriteId": "S6",
-      "text": "O montante também vai acertar os salários atrasados.",
-      "spriteDescription": "Calendário de parede com folhas soltas, estético, preto e branco",
+      "text": "O presidente eleito Sergio Janikian vai tomar posse em quatro de janeiro de dois mil e vinte e sete.",
+      "spriteDescription": "Sergio Janikian, terno alinhado, postura executiva, rosto em sombra total",
       "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
+        "enabled": true,
+        "type": "label",
+        "description": "Nome do novo presidente",
+        "text": "Sergio Janikian",
+        "position": "center",
+        "animation": "fade-in",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
@@ -130,8 +130,8 @@
     {
       "sceneNumber": 7,
       "spriteId": "S7",
-      "text": "É esperado que o dinheiro chegue ao clube nesta quinta ou sexta-feira.",
-      "spriteDescription": "Relógio analógico minimalista com ponteiros visíveis, sem números, alto contraste",
+      "text": "Aliados apontam que a decisão melhora o processo de transição administrativa.",
+      "spriteDescription": "Documentos organizados em cima de uma mesa executiva",
       "motionGraphics": {
         "enabled": false,
         "type": "none",
@@ -148,26 +148,44 @@
     {
       "sceneNumber": 8,
       "spriteId": "S8",
-      "text": "Janikian se reuniu com Guilherme Benchimol, fundador da XP.",
-      "spriteDescription": "Guilherme Benchimol, terno escuro, postura executiva, mãos juntas, rosto em sombra total",
+      "text": "O clube enfrenta graves pendências financeiras e atrasos salariais com o elenco.",
+      "spriteDescription": "Pilhas de papéis e documentos oficiais corporativos",
       "motionGraphics": {
         "enabled": true,
-        "type": "underline",
-        "description": "Nome do fundador",
-        "text": "Guilherme Benchimol",
-        "position": "bottom",
-        "animation": "slide-up",
+        "type": "warning",
+        "description": "Aviso sobre a crise financeira",
+        "text": "graves pendências financeiras",
+        "position": "center",
+        "animation": "fade-in",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
       },
-      "effect": "slow-zoom"
+      "effect": "pan-right"
     },
     {
       "sceneNumber": 9,
       "spriteId": "S9",
-      "text": "A reunião aconteceu na última terça-feira para negociar a liberação de valores.",
-      "spriteDescription": "Mesa de reunião corporativa moderna vista de cima, preto e branco",
+      "text": "O ge informou que o Corinthians também soma oito transfer bans na Fifa.",
+      "spriteDescription": "Smartphone exibindo notícia esportiva em tela digital moderna",
+      "motionGraphics": {
+        "enabled": true,
+        "type": "number-highlight",
+        "description": "Destaca o número de punições",
+        "text": "oito transfer bans",
+        "position": "center",
+        "animation": "fade-in",
+        "duration": 0.6,
+        "accentColor": "red",
+        "elements": []
+      },
+      "effect": "push"
+    },
+    {
+      "sceneNumber": 10,
+      "spriteId": "S10",
+      "text": "Sergio Janikian conseguiu negociar recursos para quitar essas dívidas urgentes.",
+      "spriteDescription": "Maleta executiva de couro aberta com notas de dinheiro estilizadas",
       "motionGraphics": {
         "enabled": false,
         "type": "none",
@@ -179,31 +197,13 @@
         "accentColor": "red",
         "elements": []
       },
-      "effect": "pan-right"
-    },
-    {
-      "sceneNumber": 10,
-      "spriteId": "S10",
-      "text": "A XP ficou com trinta e cinco milhões da verba retida.",
-      "spriteDescription": "Gráfico de barras decrescente minimalista, alto contraste, volume 3D",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "number-highlight",
-        "description": "Valor retido",
-        "text": "trinta e cinco milhões",
-        "position": "center",
-        "animation": "fade-in",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "push"
+      "effect": "slow-zoom"
     },
     {
       "sceneNumber": 11,
       "spriteId": "S11",
-      "text": "O presidente eleito entrou como fiador na operação financeira.",
-      "spriteDescription": "Caneta tinteiro clássica assinando um contrato, traço firme, preto e branco",
+      "text": "A gestão atual busca garantir a estabilidade institucional até o fim do mandato.",
+      "spriteDescription": "Bandeira oficial do Corinthians estendida, texturizada, preto e branco",
       "motionGraphics": {
         "enabled": false,
         "type": "none",
@@ -220,148 +220,22 @@
     {
       "sceneNumber": 12,
       "spriteId": "S12",
-      "text": "Ele colocou o próprio patrimônio pessoal como garantia para o negócio.",
-      "spriteDescription": "Cofre de metal pesado meio aberto com luz interna cinza, alto contraste",
+      "text": "Deixe seu comentário sobre essa mudança e siga o canal para mais notícias do Timão!",
+      "spriteDescription": "Ícone estilizado de engajamento e comentários em redes sociais",
       "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "pan-left"
-    },
-    {
-      "sceneNumber": 13,
-      "spriteId": "S13",
-      "text": "A diretoria deve salários e direitos de imagem ao elenco masculino e feminino.",
-      "spriteDescription": "Chuteira de futebol clássica preta amarrada, isolada, volume tridimensional",
-      "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "slow-zoom"
-    },
-    {
-      "sceneNumber": 14,
-      "spriteId": "S14",
-      "text": "Os atrasos também atingem os funcionários do clube.",
-      "spriteDescription": "Crachá de identificação corporativa pendurado em cordão, preto e branco",
-      "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
+        "enabled": true,
+        "type": "card",
+        "description": "CTA para comentários e seguimento",
+        "text": "siga o canal para mais notícias do Timão!",
+        "position": "bottom",
+        "animation": "fade-in",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
       },
       "effect": "pan-right"
-    },
-    {
-      "sceneNumber": 15,
-      "spriteId": "S15",
-      "text": "O volante André e o atacante Yuri Alberto já entraram na Justiça.",
-      "spriteDescription": "André, camisa preta do Corinthians, braços cruzados, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "label",
-        "description": "Jogador citado",
-        "text": "André",
-        "position": "bottom",
-        "animation": "slide-up",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "push"
-    },
-    {
-      "sceneNumber": 16,
-      "spriteId": "S16",
-      "text": "O Corinthians tem oito transfer bans em vigor que totalizam vinte milhões de reais.",
-      "spriteDescription": "Balança de justiça clássica em equilíbrio, metal escuro, alto contraste",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "number-highlight",
-        "description": "Dívida total",
-        "text": "vinte milhões",
-        "position": "center",
-        "animation": "fade-in",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "zoom"
-    },
-    {
-      "sceneNumber": 17,
-      "spriteId": "S17",
-      "text": "A Fifa deu um ultimato para o clube pagar até trinta e um de dezembro.",
-      "spriteDescription": "Cartão vermelho estilizado em tons de cinza escuro, formato retangular vertical",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "warning",
-        "description": "Prazo limite",
-        "text": "trinta e um de dezembro",
-        "position": "center",
-        "animation": "zoom",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "pan-left"
-    },
-    {
-      "sceneNumber": 18,
-      "spriteId": "S18",
-      "text": "Caso contrário, o time perderia seis pontos no Campeonato Brasileiro.",
-      "spriteDescription": "Bola de futebol oficial clássica de gomos, costura detalhada, volume 3D",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "number-highlight",
-        "description": "Pontos em risco",
-        "text": "seis pontos",
-        "position": "center",
-        "animation": "fade-in",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "slow-zoom"
-    },
-    {
-      "sceneNumber": 19,
-      "spriteId": "S19",
-      "text": "Deixe seu like, comente sua opinião e siga o nosso perfil para mais notícias do Timão!",
-      "spriteDescription": "Ícone estilizado de polegar para cima em alto relevo, preto, branco e cinza",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "emphasis",
-        "description": "Chamada para ação final",
-        "text": "Deixe seu like",
-        "position": "bottom",
-        "animation": "bounce",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "zoom"
     }
   ],
-  "sceneCount": 19,
-  "durationEstimate": 76
+  "sceneCount": 12,
+  "durationEstimate": 48
 }
