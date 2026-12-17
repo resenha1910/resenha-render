@@ -1,34 +1,34 @@
 {
-  "title": "Corinthians paga transfer bans e evita rebaixamento",
+  "title": "Napoli reduz oferta por André após processo contra o Corinthians",
   "headline": "",
-  "summary": "O Corinthians quitou dívida de R$ 5,8 milhões com ex-auxiliares de Vítor Pereira e evitou a perda de seis pontos no Brasileirão.",
-  "source": "Ge",
-  "cta": "Deixe seu like, comente o que achou e siga o canal para não perder nenhuma novidade!",
-  "text": "Isso livrou o Corinthians do rebaixamento! Faaala Fiel! O clube pagou cinco milhões e oitocentos mil reais para quitar uma dívida na Fifa. O pagamento resolveu pendências com ex-auxiliares de Vítor Pereira. A punição poderia tirar seis pontos do time no Campeonato Brasileiro. A grana veio da antecipação da renovação de contrato com o Banco BMG. O clube também já tinha resolvido a pendência pela contratação de André Carrillo. Agora, o Corinthians aguarda a Fifa retirar as sanções do sistema. A expectativa é que isso ocorra em até três dias. Ainda há dois transfer bans ativos pelas compras de José Martínez e Charles. A informação foi publicada pelo Estadão e confirmada pelo ge. Deixe seu like, comente o que achou e siga o canal para não perder nenhuma novidade!",
-  "narration": "Isso livrou o Corinthians do rebaixamento! Faaala Fiel! O clube pagou cinco milhões e oitocentos mil reais para quitar uma dívida na Fifa. O pagamento resolveu pendências com ex-auxiliares de Vítor Pereira. A punição poderia tirar seis pontos do time no Campeonato Brasileiro. A grana veio da antecipação da renovação de contrato com o Banco BMG. O clube também já tinha resolvido a pendência pela contratação de André Carrillo. Agora, o Corinthians aguarda a Fifa retirar as sanções do sistema. A expectativa é que isso ocorra em até três dias. Ainda há dois transfer bans ativos pelas compras de José Martínez e Charles. A informação foi publicada pelo Estadão e confirmada pelo ge. Deixe seu like, comente o que achou e siga o canal para não perder nenhuma novidade!",
+  "summary": "O Napoli avançou na contratação de André por R$ 62 milhões, valor abaixo do esperado após o volante processar o Corinthians por atrasos.",
+  "source": "ge",
+  "cta": "Curtiu a novidade? Deixe seu comentário, curta o vídeo e siga o canal para não perder nada!",
+  "text": "Isso muda o futuro do volante André! Faaala Fiel! O Napoli, da Itália, avançou para contratar o meio-campista do Corinthians. Mas o clube italiano reduziu a oferta pelo jogador. A proposta agora é de dez milhões de euros. O equivalente a cerca de sessenta e dois milhões de reais. Deste montante, o Corinthians terá direito a setenta por cento. Mas precisará repassar dez por cento ao empresário Diogo Silva. Ou seja, o clube deve ficar com cerca de trinta e nove milhões de reais. A proposta prevê o pagamento ao longo de três anos. E André se juntaria ao Napoli no início de dois mil e vinte e sete. A diretoria alvinegra entende que dificilmente receberá um valor parecido com o anterior. O clube perdeu poder de barganha após o processo movido pelo atleta. André acionou a Justiça do Trabalho pedindo a rescisão contratual. O jogador alega atrasos no FGTS e também nos salários. Segundo o ge, o acordo livraria o próximo clube de indenizar o Corinthians. Curtiu a novidade? Deixe seu comentário, curta o vídeo e siga o canal para não perder nada!",
+  "narration": "Isso muda o futuro do volante André! Faaala Fiel! O Napoli, da Itália, avançou para contratar o meio-campista do Corinthians. Mas o clube italiano reduziu a oferta pelo jogador. A proposta agora é de dez milhões de euros. O equivalente a cerca de sessenta e dois milhões de reais. Deste montante, o Corinthians terá direito a setenta por cento. Mas precisará repassar dez por cento ao empresário Diogo Silva. Ou seja, o clube deve ficar com cerca de trinta e nove milhões de reais. A proposta prevê o pagamento ao longo de três anos. E André se juntaria ao Napoli no início de dois mil e vinte e sete. A diretoria alvinegra entende que dificilmente receberá um valor parecido com o anterior. O clube perdeu poder de barganha após o processo movido pelo atleta. André acionou a Justiça do Trabalho pedindo a rescisão contratual. O jogador alega atrasos no FGTS e também nos salários. Segundo o ge, o acordo livraria o próximo clube de indenizar o Corinthians. Curtiu a novidade? Deixe seu comentário, curta o vídeo e siga o canal para não perder nada!",
   "keywords": [
+    "André",
+    "Napoli",
     "Corinthians",
-    "transfer ban",
-    "rebaixamento",
-    "Fifa",
-    "Vítor Pereira",
-    "Campeonato Brasileiro",
-    "Banco BMG",
-    "André Carrillo",
-    "José Martínez",
-    "Charles"
+    "transferência",
+    "oferta",
+    "justiça",
+    "rescisão",
+    "salários",
+    "FGTS",
+    "futebol"
   ],
   "scenes": [
     {
       "sceneNumber": 1,
       "spriteId": "S1",
-      "text": "Isso livrou o Corinthians do rebaixamento!",
-      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza, alto relevo 3D",
+      "text": "Isso muda o futuro do volante André!",
+      "spriteDescription": "André, camisa preta do Corinthians, braços cruzados, rosto em sombra total",
       "motionGraphics": {
         "enabled": true,
-        "type": "warning",
-        "description": "Destaque para o rebaixamento evitado",
-        "text": "Isso livrou o Corinthians do rebaixamento!",
+        "type": "emphasis",
+        "description": "Destaque da chamada",
+        "text": "Isso muda o futuro do volante André!",
         "position": "center",
         "animation": "fade-in",
         "duration": 0.6,
@@ -41,11 +41,11 @@
       "sceneNumber": 2,
       "spriteId": "S2",
       "text": "Faaala Fiel!",
-      "spriteDescription": "Torcedor com camisa preta do Corinthians, braços cruzados, rosto em sombra total",
+      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza",
       "motionGraphics": {
         "enabled": true,
         "type": "label",
-        "description": "Chamada para a Fiel",
+        "description": "Saudação Fiel",
         "text": "Faaala Fiel!",
         "position": "bottom",
         "animation": "slide-up",
@@ -58,15 +58,15 @@
     {
       "sceneNumber": 3,
       "spriteId": "S3",
-      "text": "O clube pagou cinco milhões e oitocentos mil reais para quitar uma dívida na Fifa.",
-      "spriteDescription": "Filipe Almeida, camisa preta do Corinthians, braços cruzados, rosto em sombra total",
+      "text": "O Napoli, da Itália, avançou para contratar o meio-campista do Corinthians.",
+      "spriteDescription": "André, chuteira preta, pose de corrida, rosto em sombra total",
       "motionGraphics": {
         "enabled": true,
-        "type": "number-highlight",
-        "description": "Valor pago",
-        "text": "cinco milhões e oitocentos mil reais",
-        "position": "center",
-        "animation": "fade-in",
+        "type": "none",
+        "description": "",
+        "text": "",
+        "position": "",
+        "animation": "",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
@@ -76,8 +76,8 @@
     {
       "sceneNumber": 4,
       "spriteId": "S4",
-      "text": "O pagamento resolveu pendências com ex-auxiliares de Vítor Pereira.",
-      "spriteDescription": "Luis Miguel, camisa preta do Corinthians, braços cruzados, rosto em sombra total",
+      "text": "Mas o clube italiano reduziu a oferta pelo jogador.",
+      "spriteDescription": "André, bola de futebol sob o pé, rosto em sombra total",
       "motionGraphics": {
         "enabled": false,
         "type": "none",
@@ -94,13 +94,13 @@
     {
       "sceneNumber": 5,
       "spriteId": "S5",
-      "text": "A punição poderia tirar seis pontos do time no Campeonato Brasileiro.",
-      "spriteDescription": "Bruno Moura, camisa preta do Corinthians, braços cruzados, rosto em sombra total",
+      "text": "A proposta agora é de dez milhões de euros.",
+      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza",
       "motionGraphics": {
         "enabled": true,
         "type": "number-highlight",
-        "description": "Perda de pontos evitada",
-        "text": "seis pontos",
+        "description": "Valor da oferta",
+        "text": "dez milhões de euros",
         "position": "center",
         "animation": "fade-in",
         "duration": 0.6,
@@ -112,15 +112,15 @@
     {
       "sceneNumber": 6,
       "spriteId": "S6",
-      "text": "A grana veio da antecipação da renovação de contrato com o Banco BMG.",
-      "spriteDescription": "Luis Nuno Nédio, camisa preta do Corinthians, braços cruzados, rosto em sombra total",
+      "text": "O equivalente a cerca de sessenta e dois milhões de reais.",
+      "spriteDescription": "André, comemorando com braço erguido, rosto em sombra total",
       "motionGraphics": {
-        "enabled": true,
-        "type": "card",
-        "description": "Patrocínio Banco BMG",
-        "text": "Banco BMG",
-        "position": "bottom",
-        "animation": "slide-up",
+        "enabled": false,
+        "type": "none",
+        "description": "",
+        "text": "",
+        "position": "",
+        "animation": "",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
@@ -130,15 +130,15 @@
     {
       "sceneNumber": 7,
       "spriteId": "S7",
-      "text": "O clube também já tinha resolvido a pendência pela contratação de André Carrillo.",
-      "spriteDescription": "António Ascensão, camisa preta do Corinthians, braços cruzados, rosto em sombra total",
+      "text": "Deste montante, o Corinthians terá direito a setenta por cento.",
+      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza",
       "motionGraphics": {
         "enabled": true,
-        "type": "emphasis",
-        "description": "Contratação de André Carrillo",
-        "text": "André Carrillo",
+        "type": "number-highlight",
+        "description": "Porcentagem do clube",
+        "text": "setenta por cento",
         "position": "center",
-        "animation": "fade-in",
+        "animation": "slide-up",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
@@ -148,8 +148,98 @@
     {
       "sceneNumber": 8,
       "spriteId": "S8",
-      "text": "Agora, o Corinthians aguarda a Fifa retirar as sanções do sistema.",
-      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza, alto relevo 3D",
+      "text": "Mas precisará repassar dez por cento ao empresário Diogo Silva.",
+      "spriteDescription": "Diogo Silva, terno preto, postura séria, rosto em sombra total",
+      "motionGraphics": {
+        "enabled": true,
+        "type": "underline",
+        "description": "Comissão",
+        "text": "Diogo Silva",
+        "position": "bottom",
+        "animation": "fade-in",
+        "duration": 0.6,
+        "accentColor": "red",
+        "elements": []
+      },
+      "effect": "pan-left"
+    },
+    {
+      "sceneNumber": 9,
+      "spriteId": "S9",
+      "text": "Ou seja, o clube deve ficar com cerca de trinta e nove milhões de reais.",
+      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza",
+      "motionGraphics": {
+        "enabled": false,
+        "type": "none",
+        "description": "",
+        "text": "",
+        "position": "",
+        "animation": "",
+        "duration": 0.6,
+        "accentColor": "red",
+        "elements": []
+      },
+      "effect": "zoom"
+    },
+    {
+      "sceneNumber": 10,
+      "spriteId": "S10",
+      "text": "A proposta prevê o pagamento ao longo de três anos.",
+      "spriteDescription": "André, camisa preta, braços cruzados, rosto em sombra total",
+      "motionGraphics": {
+        "enabled": false,
+        "type": "none",
+        "description": "",
+        "text": "",
+        "position": "",
+        "animation": "",
+        "duration": 0.6,
+        "accentColor": "red",
+        "elements": []
+      },
+      "effect": "pan-right"
+    },
+    {
+      "sceneNumber": 11,
+      "spriteId": "S11",
+      "text": "E André se juntaria ao Napoli no início de dois mil e vinte e sete.",
+      "spriteDescription": "André, pose de perfil, uniforme preto, rosto em sombra total",
+      "motionGraphics": {
+        "enabled": true,
+        "type": "label",
+        "description": "Ano da transferência",
+        "text": "dois mil e vinte e sete",
+        "position": "center",
+        "animation": "fade-in",
+        "duration": 0.6,
+        "accentColor": "red",
+        "elements": []
+      },
+      "effect": "push"
+    },
+    {
+      "sceneNumber": 12,
+      "spriteId": "S12",
+      "text": "A diretoria alvinegra entende que dificilmente receberá um valor parecido com o anterior.",
+      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza",
+      "motionGraphics": {
+        "enabled": false,
+        "type": "none",
+        "description": "",
+        "text": "",
+        "position": "",
+        "animation": "",
+        "duration": 0.6,
+        "accentColor": "red",
+        "elements": []
+      },
+      "effect": "slow-zoom"
+    },
+    {
+      "sceneNumber": 13,
+      "spriteId": "S13",
+      "text": "O clube perdeu poder de barganha após o processo movido pelo atleta.",
+      "spriteDescription": "André, com a mão na cabeça, preocupado, rosto em sombra total",
       "motionGraphics": {
         "enabled": false,
         "type": "none",
@@ -164,17 +254,17 @@
       "effect": "pan-left"
     },
     {
-      "sceneNumber": 9,
-      "spriteId": "S9",
-      "text": "A expectativa é que isso ocorra em até três dias.",
-      "spriteDescription": "Torcedor com camisa preta do Corinthians, braços cruzados, rosto em sombra total",
+      "sceneNumber": 14,
+      "spriteId": "S14",
+      "text": "André acionou a Justiça do Trabalho pedindo a rescisão contratual.",
+      "spriteDescription": "André, caminhando sério, uniforme preto, rosto em sombra total",
       "motionGraphics": {
         "enabled": true,
-        "type": "number-highlight",
-        "description": "Prazo da Fifa",
-        "text": "três dias",
+        "type": "warning",
+        "description": "Ação judicial",
+        "text": "Justiça do Trabalho",
         "position": "center",
-        "animation": "fade-in",
+        "animation": "slide-up",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
@@ -182,17 +272,17 @@
       "effect": "zoom"
     },
     {
-      "sceneNumber": 10,
-      "spriteId": "S10",
-      "text": "Ainda há dois transfer bans ativos pelas compras de José Martínez e Charles.",
-      "spriteDescription": "José Martínez, camisa preta do Corinthians, braços cruzados, rosto em sombra total",
+      "sceneNumber": 15,
+      "spriteId": "S15",
+      "text": "O jogador alega atrasos no FGTS e também nos salários.",
+      "spriteDescription": "André, braços cruzados, expressão firme, rosto em sombra total",
       "motionGraphics": {
-        "enabled": true,
-        "type": "warning",
-        "description": "Transfer bans restantes",
-        "text": "dois transfer bans ativos",
-        "position": "bottom",
-        "animation": "slide-up",
+        "enabled": false,
+        "type": "none",
+        "description": "",
+        "text": "",
+        "position": "",
+        "animation": "",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
@@ -200,16 +290,16 @@
       "effect": "pan-right"
     },
     {
-      "sceneNumber": 11,
-      "spriteId": "S11",
-      "text": "A informação foi publicada pelo Estadão e confirmada pelo ge.",
-      "spriteDescription": "Charles, camisa preta do Corinthians, braços cruzados, rosto em sombra total",
+      "sceneNumber": 16,
+      "spriteId": "S16",
+      "text": "Segundo o ge, o acordo livraria o próximo clube de indenizar o Corinthians.",
+      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza",
       "motionGraphics": {
         "enabled": true,
         "type": "label",
-        "description": "Confirmação da notícia",
-        "text": "confirmada pelo ge",
-        "position": "center",
+        "description": "Fonte da notícia",
+        "text": "ge",
+        "position": "bottom",
         "animation": "fade-in",
         "duration": 0.6,
         "accentColor": "red",
@@ -218,24 +308,24 @@
       "effect": "push"
     },
     {
-      "sceneNumber": 12,
-      "spriteId": "S12",
-      "text": "Deixe seu like, comente o que achou e siga o canal para não perder nenhuma novidade!",
-      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza, alto relevo 3D",
+      "sceneNumber": 17,
+      "spriteId": "S17",
+      "text": "Curtiu a novidade? Deixe seu comentário, curta o vídeo e siga o canal para não perder nada!",
+      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza",
       "motionGraphics": {
         "enabled": true,
-        "type": "emphasis",
-        "description": "Chamada para ação final",
-        "text": "Deixe seu like",
-        "position": "bottom",
+        "type": "card",
+        "description": "Chamada para ação",
+        "text": "Curtiu a novidade?",
+        "position": "center",
         "animation": "slide-up",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
       },
-      "effect": "zoom"
+      "effect": "slow-zoom"
     }
   ],
-  "sceneCount": 12,
-  "durationEstimate": 48
+  "sceneCount": 17,
+  "durationEstimate": 68
 }
