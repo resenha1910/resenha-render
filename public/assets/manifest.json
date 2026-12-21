@@ -1,0 +1,740 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-21",
+  "club": "Sport Club Corinthians Paulista",
+  "pessoas": [
+    {
+      "id": "hugo-souza",
+      "nome": "Hugo Souza",
+      "categoria": "masculino",
+      "subcategoria": "Goleiro",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/hugo-souza.png",
+      "hasAsset": false
+    },
+    {
+      "id": "felipe-longo",
+      "nome": "Felipe Longo",
+      "categoria": "masculino",
+      "subcategoria": "Goleiro",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/felipe-longo.png",
+      "hasAsset": false
+    },
+    {
+      "id": "kaue",
+      "nome": "Kauê",
+      "categoria": "masculino",
+      "subcategoria": "Goleiro",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/kaue.png",
+      "hasAsset": false
+    },
+    {
+      "id": "matheus-donelli",
+      "nome": "Matheus Donelli",
+      "categoria": "masculino",
+      "subcategoria": "Goleiro",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/matheus-donelli.png",
+      "hasAsset": false
+    },
+    {
+      "id": "matheuzinho",
+      "nome": "Matheuzinho",
+      "categoria": "masculino",
+      "subcategoria": "Lateral-Direito",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/matheuzinho.png",
+      "hasAsset": false
+    },
+    {
+      "id": "pedro-milans",
+      "nome": "Pedro Milans",
+      "categoria": "masculino",
+      "subcategoria": "Lateral-Direito",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/pedro-milans.png",
+      "hasAsset": false
+    },
+    {
+      "id": "matheus-bidu",
+      "nome": "Matheus Bidu",
+      "categoria": "masculino",
+      "subcategoria": "Lateral-Esquerdo",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/matheus-bidu.png",
+      "hasAsset": false
+    },
+    {
+      "id": "hugo",
+      "nome": "Hugo",
+      "categoria": "masculino",
+      "subcategoria": "Lateral-Esquerdo",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/hugo.png",
+      "hasAsset": false
+    },
+    {
+      "id": "fabrizio-angileri",
+      "nome": "Fabrizio Angileri",
+      "categoria": "masculino",
+      "subcategoria": "Lateral-Esquerdo",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/fabrizio-angileri.png",
+      "hasAsset": false
+    },
+    {
+      "id": "andre-ramalho",
+      "nome": "André Ramalho",
+      "categoria": "masculino",
+      "subcategoria": "Zagueiro",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/andre-ramalho.png",
+      "hasAsset": false
+    },
+    {
+      "id": "gustavo-henrique",
+      "nome": "Gustavo Henrique",
+      "categoria": "masculino",
+      "subcategoria": "Zagueiro",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/gustavo-henrique.png",
+      "hasAsset": false
+    },
+    {
+      "id": "felix-torres",
+      "nome": "Félix Torres",
+      "categoria": "masculino",
+      "subcategoria": "Zagueiro",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/felix-torres.png",
+      "hasAsset": false
+    },
+    {
+      "id": "gabriel-paulista",
+      "nome": "Gabriel Paulista",
+      "categoria": "masculino",
+      "subcategoria": "Zagueiro",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/gabriel-paulista.png",
+      "hasAsset": false
+    },
+    {
+      "id": "joao-pedro-tchoca",
+      "nome": "João Pedro Tchoca",
+      "categoria": "masculino",
+      "subcategoria": "Zagueiro",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/joao-pedro-tchoca.png",
+      "hasAsset": false
+    },
+    {
+      "id": "rodrigo-garro",
+      "nome": "Rodrigo Garro",
+      "categoria": "masculino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/rodrigo-garro.png",
+      "hasAsset": false
+    },
+    {
+      "id": "breno-bidon",
+      "nome": "Breno Bidon",
+      "categoria": "masculino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/breno-bidon.png",
+      "hasAsset": false
+    },
+    {
+      "id": "raniele",
+      "nome": "Raniele",
+      "categoria": "masculino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/raniele.png",
+      "hasAsset": false
+    },
+    {
+      "id": "charles",
+      "nome": "Charles",
+      "categoria": "masculino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/charles.png",
+      "hasAsset": false
+    },
+    {
+      "id": "andre-carrillo",
+      "nome": "André Carrillo",
+      "categoria": "masculino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/andre-carrillo.png",
+      "hasAsset": false
+    },
+    {
+      "id": "alex-santana",
+      "nome": "Alex Santana",
+      "categoria": "masculino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/alex-santana.png",
+      "hasAsset": false
+    },
+    {
+      "id": "allan",
+      "nome": "Allan",
+      "categoria": "masculino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/allan.png",
+      "hasAsset": false
+    },
+    {
+      "id": "matheus-pereira",
+      "nome": "Matheus Pereira",
+      "categoria": "masculino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/matheus-pereira.png",
+      "hasAsset": false
+    },
+    {
+      "id": "andre",
+      "nome": "André",
+      "categoria": "masculino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/andre.png",
+      "hasAsset": false
+    },
+    {
+      "id": "dieguinho",
+      "nome": "Dieguinho",
+      "categoria": "masculino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/dieguinho.png",
+      "hasAsset": false
+    },
+    {
+      "id": "memphis-depay",
+      "nome": "Memphis Depay",
+      "categoria": "masculino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/memphis-depay.png",
+      "hasAsset": false
+    },
+    {
+      "id": "yuri-alberto",
+      "nome": "Yuri Alberto",
+      "categoria": "masculino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/yuri-alberto.png",
+      "hasAsset": false
+    },
+    {
+      "id": "pedro-raul",
+      "nome": "Pedro Raul",
+      "categoria": "masculino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/pedro-raul.png",
+      "hasAsset": false
+    },
+    {
+      "id": "vitinho",
+      "nome": "Vitinho",
+      "categoria": "masculino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/vitinho.png",
+      "hasAsset": false
+    },
+    {
+      "id": "kayke",
+      "nome": "Kayke",
+      "categoria": "masculino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/kayke.png",
+      "hasAsset": false
+    },
+    {
+      "id": "kaio-cesar",
+      "nome": "Kaio César",
+      "categoria": "masculino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/kaio-cesar.png",
+      "hasAsset": false
+    },
+    {
+      "id": "gui-negao",
+      "nome": "Gui Negão",
+      "categoria": "masculino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/gui-negao.png",
+      "hasAsset": false
+    },
+    {
+      "id": "zakaria-labyad",
+      "nome": "Zakaria Labyad",
+      "categoria": "masculino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/zakaria-labyad.png",
+      "hasAsset": false
+    },
+    {
+      "id": "jesse-lingard",
+      "nome": "Jesse Lingard",
+      "categoria": "masculino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/masculino/jesse-lingard.png",
+      "hasAsset": false
+    },
+    {
+      "id": "lele",
+      "nome": "Lelê",
+      "categoria": "feminino",
+      "subcategoria": "Goleira",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/lele.png",
+      "hasAsset": false
+    },
+    {
+      "id": "ana-morganti",
+      "nome": "Ana Morganti",
+      "categoria": "feminino",
+      "subcategoria": "Goleira",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/ana-morganti.png",
+      "hasAsset": false
+    },
+    {
+      "id": "nicole-ramos",
+      "nome": "Nicole Ramos",
+      "categoria": "feminino",
+      "subcategoria": "Goleira",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/nicole-ramos.png",
+      "hasAsset": false
+    },
+    {
+      "id": "rillary",
+      "nome": "Rillary",
+      "categoria": "feminino",
+      "subcategoria": "Goleira",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/rillary.png",
+      "hasAsset": false
+    },
+    {
+      "id": "tamires",
+      "nome": "Tamires",
+      "categoria": "feminino",
+      "subcategoria": "Defensora",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/tamires.png",
+      "hasAsset": false
+    },
+    {
+      "id": "gi-fernandes",
+      "nome": "Gi Fernandes",
+      "categoria": "feminino",
+      "subcategoria": "Defensora",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/gi-fernandes.png",
+      "hasAsset": false
+    },
+    {
+      "id": "thais-ferreira",
+      "nome": "Thaís Ferreira",
+      "categoria": "feminino",
+      "subcategoria": "Defensora",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/thais-ferreira.png",
+      "hasAsset": false
+    },
+    {
+      "id": "thais-regina",
+      "nome": "Thais Regina",
+      "categoria": "feminino",
+      "subcategoria": "Defensora",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/thais-regina.png",
+      "hasAsset": false
+    },
+    {
+      "id": "erika",
+      "nome": "Érika",
+      "categoria": "feminino",
+      "subcategoria": "Defensora",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/erika.png",
+      "hasAsset": false
+    },
+    {
+      "id": "agustina-barroso",
+      "nome": "Agustina Barroso",
+      "categoria": "feminino",
+      "subcategoria": "Defensora",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/agustina-barroso.png",
+      "hasAsset": false
+    },
+    {
+      "id": "duda-mineira",
+      "nome": "Duda Mineira",
+      "categoria": "feminino",
+      "subcategoria": "Defensora",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/duda-mineira.png",
+      "hasAsset": false
+    },
+    {
+      "id": "leticia-teles",
+      "nome": "Letícia Teles",
+      "categoria": "feminino",
+      "subcategoria": "Defensora",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/leticia-teles.png",
+      "hasAsset": false
+    },
+    {
+      "id": "juliete",
+      "nome": "Juliete",
+      "categoria": "feminino",
+      "subcategoria": "Defensora",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/juliete.png",
+      "hasAsset": false
+    },
+    {
+      "id": "rafa-rocha",
+      "nome": "Rafa Rocha",
+      "categoria": "feminino",
+      "subcategoria": "Defensora",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/rafa-rocha.png",
+      "hasAsset": false
+    },
+    {
+      "id": "gabi-zanotti",
+      "nome": "Gabi Zanotti",
+      "categoria": "feminino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/gabi-zanotti.png",
+      "hasAsset": false
+    },
+    {
+      "id": "vic-albuquerque",
+      "nome": "Vic Albuquerque",
+      "categoria": "feminino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/vic-albuquerque.png",
+      "hasAsset": true
+    },
+    {
+      "id": "duda-sampaio",
+      "nome": "Duda Sampaio",
+      "categoria": "feminino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/duda-sampaio.png",
+      "hasAsset": false
+    },
+    {
+      "id": "ana-vitoria",
+      "nome": "Ana Vitória",
+      "categoria": "feminino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/ana-vitoria.png",
+      "hasAsset": false
+    },
+    {
+      "id": "andressa-alves",
+      "nome": "Andressa Alves",
+      "categoria": "feminino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/andressa-alves.png",
+      "hasAsset": false
+    },
+    {
+      "id": "dayana-rodriguez",
+      "nome": "Dayana Rodríguez",
+      "categoria": "feminino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/dayana-rodriguez.png",
+      "hasAsset": false
+    },
+    {
+      "id": "leticia-monteiro",
+      "nome": "Letícia Monteiro",
+      "categoria": "feminino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/leticia-monteiro.png",
+      "hasAsset": false
+    },
+    {
+      "id": "paola-garcia",
+      "nome": "Paola García",
+      "categoria": "feminino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/paola-garcia.png",
+      "hasAsset": false
+    },
+    {
+      "id": "ivana-fuso",
+      "nome": "Ivana Fuso",
+      "categoria": "feminino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/ivana-fuso.png",
+      "hasAsset": false
+    },
+    {
+      "id": "belen-aquino",
+      "nome": "Belén Aquino",
+      "categoria": "feminino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/belen-aquino.png",
+      "hasAsset": false
+    },
+    {
+      "id": "nicole-marussi",
+      "nome": "Nicole Marussi",
+      "categoria": "feminino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/nicole-marussi.png",
+      "hasAsset": false
+    },
+    {
+      "id": "juliana-passari",
+      "nome": "Juliana Passari",
+      "categoria": "feminino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/juliana-passari.png",
+      "hasAsset": false
+    },
+    {
+      "id": "manu-olivan",
+      "nome": "Manu Olivan",
+      "categoria": "feminino",
+      "subcategoria": "Meio-Campista",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/manu-olivan.png",
+      "hasAsset": false
+    },
+    {
+      "id": "jaqueline",
+      "nome": "Jaqueline",
+      "categoria": "feminino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/jaqueline.png",
+      "hasAsset": false
+    },
+    {
+      "id": "carol-nogueira",
+      "nome": "Carol Nogueira",
+      "categoria": "feminino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/carol-nogueira.png",
+      "hasAsset": false
+    },
+    {
+      "id": "gisela-robledo",
+      "nome": "Gisela Robledo",
+      "categoria": "feminino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/gisela-robledo.png",
+      "hasAsset": false
+    },
+    {
+      "id": "jhonson",
+      "nome": "Jhonson",
+      "categoria": "feminino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/jhonson.png",
+      "hasAsset": false
+    },
+    {
+      "id": "ariel-godoi",
+      "nome": "Ariel Godoi",
+      "categoria": "feminino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/ariel-godoi.png",
+      "hasAsset": false
+    },
+    {
+      "id": "rhaizza",
+      "nome": "Rhaizza",
+      "categoria": "feminino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/rhaizza.png",
+      "hasAsset": false
+    },
+    {
+      "id": "ellen",
+      "nome": "Ellen",
+      "categoria": "feminino",
+      "subcategoria": "Atacante",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/feminino/ellen.png",
+      "hasAsset": false
+    },
+    {
+      "id": "clarence-seedorf",
+      "nome": "Clarence Seedorf",
+      "categoria": "comissao-tecnica",
+      "subcategoria": "Técnico (Masculino)",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/comissao-tecnica/clarence-seedorf.png",
+      "hasAsset": false
+    },
+    {
+      "id": "pablo-lopez-vidal",
+      "nome": "Pablo Lopez Vidal",
+      "categoria": "comissao-tecnica",
+      "subcategoria": "Auxiliar Técnico (Masculino)",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/comissao-tecnica/pablo-lopez-vidal.png",
+      "hasAsset": false
+    },
+    {
+      "id": "leo-porto",
+      "nome": "Léo Porto",
+      "categoria": "comissao-tecnica",
+      "subcategoria": "Auxiliar Técnico (Masculino)",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/comissao-tecnica/leo-porto.png",
+      "hasAsset": false
+    },
+    {
+      "id": "julio-cesar",
+      "nome": "Julio Cesar",
+      "categoria": "comissao-tecnica",
+      "subcategoria": "Gerente de Futebol (Masculino)",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/comissao-tecnica/julio-cesar.png",
+      "hasAsset": false
+    },
+    {
+      "id": "lucas-macorin",
+      "nome": "Lucas Macorin",
+      "categoria": "comissao-tecnica",
+      "subcategoria": "Técnico (Feminino)",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/comissao-tecnica/lucas-macorin.png",
+      "hasAsset": false
+    },
+    {
+      "id": "matheus-mousadis",
+      "nome": "Matheus Mousadis",
+      "categoria": "comissao-tecnica",
+      "subcategoria": "Auxiliar Técnico (Feminino)",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/comissao-tecnica/matheus-mousadis.png",
+      "hasAsset": false
+    },
+    {
+      "id": "leandro-idalino",
+      "nome": "Leandro Idalino",
+      "categoria": "comissao-tecnica",
+      "subcategoria": "Preparador de Goleiras (Feminino)",
+      "status": "ativo",
+      "arquivo": "assets/pessoas/comissao-tecnica/leandro-idalino.png",
+      "hasAsset": false
+    },
+    {
+      "id": "osmar-stabile",
+      "nome": "Osmar Stabile",
+      "categoria": "dirigentes",
+      "subcategoria": "Presidente (Licenciado)",
+      "status": "transicao",
+      "arquivo": "assets/pessoas/dirigentes/osmar-stabile.png",
+      "hasAsset": false
+    },
+    {
+      "id": "armando-mendonca",
+      "nome": "Armando Mendonça",
+      "categoria": "dirigentes",
+      "subcategoria": "Presidente em Exercício",
+      "status": "transicao",
+      "arquivo": "assets/pessoas/dirigentes/armando-mendonca.png",
+      "hasAsset": false
+    },
+    {
+      "id": "sergio-janikian",
+      "nome": "Sergio Janikian",
+      "categoria": "dirigentes",
+      "subcategoria": "Presidente Eleito (2027-2029)",
+      "status": "transicao",
+      "arquivo": "assets/pessoas/dirigentes/sergio-janikian.png",
+      "hasAsset": false
+    },
+    {
+      "id": "ricardinho",
+      "nome": "Ricardinho",
+      "categoria": "dirigentes",
+      "subcategoria": "Diretor Executivo Técnico (Transição)",
+      "status": "transicao",
+      "arquivo": "assets/pessoas/dirigentes/ricardinho.png",
+      "hasAsset": false
+    },
+    {
+      "id": "celso-campelo",
+      "nome": "Celso Campelo",
+      "categoria": "dirigentes",
+      "subcategoria": "Diretor Admin-Financeiro (Transição)",
+      "status": "transicao",
+      "arquivo": "assets/pessoas/dirigentes/celso-campelo.png",
+      "hasAsset": false
+    },
+    {
+      "id": "luiz-alberto-bussab",
+      "nome": "Luiz Alberto Bussab",
+      "categoria": "dirigentes",
+      "subcategoria": "Diretor Jurídico (Transição)",
+      "status": "transicao",
+      "arquivo": "assets/pessoas/dirigentes/luiz-alberto-bussab.png",
+      "hasAsset": false
+    },
+    {
+      "id": "marcelo-borsio",
+      "nome": "Marcelo Borsio",
+      "categoria": "dirigentes",
+      "subcategoria": "Diretor de Combate à Corrupção (Transição)",
+      "status": "transicao",
+      "arquivo": "assets/pessoas/dirigentes/marcelo-borsio.png",
+      "hasAsset": false
+    }
+  ],
+  "cenarios": [],
+  "overlays": [],
+  "branding": [],
+  "fonts": []
+}
