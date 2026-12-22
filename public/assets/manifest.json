@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "club": "Sport Club Corinthians Paulista",
   "pessoas": [
     {
@@ -10,7 +10,13 @@
       "subcategoria": "Goleiro",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/hugo-souza.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/hugo-souza__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "felipe-longo",
@@ -19,7 +25,17 @@
       "subcategoria": "Goleiro",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/felipe-longo.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/felipe-longo__padrao.png",
+          "tag": "padrao"
+        },
+        {
+          "arquivo": "assets/pessoas/masculino/felipe-longo__serio.png",
+          "tag": "serio"
+        }
+      ]
     },
     {
       "id": "kaue",
@@ -28,7 +44,13 @@
       "subcategoria": "Goleiro",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/kaue.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/kaue__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "matheus-donelli",
@@ -37,7 +59,21 @@
       "subcategoria": "Goleiro",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/matheus-donelli.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/matheus-donelli__comemorando.png",
+          "tag": "comemorando"
+        },
+        {
+          "arquivo": "assets/pessoas/masculino/matheus-donelli__padrao.png",
+          "tag": "padrao"
+        },
+        {
+          "arquivo": "assets/pessoas/masculino/matheus-donelli__serio.png",
+          "tag": "serio"
+        }
+      ]
     },
     {
       "id": "matheuzinho",
@@ -46,7 +82,17 @@
       "subcategoria": "Lateral-Direito",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/matheuzinho.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/matheuzinho__padrao.png",
+          "tag": "padrao"
+        },
+        {
+          "arquivo": "assets/pessoas/masculino/matheuzinho__serio.png",
+          "tag": "serio"
+        }
+      ]
     },
     {
       "id": "pedro-milans",
@@ -55,7 +101,13 @@
       "subcategoria": "Lateral-Direito",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/pedro-milans.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/pedro-milans__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "matheus-bidu",
@@ -64,7 +116,13 @@
       "subcategoria": "Lateral-Esquerdo",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/matheus-bidu.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/matheus-bidu__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "hugo",
@@ -73,7 +131,17 @@
       "subcategoria": "Lateral-Esquerdo",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/hugo.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/hugo__padrao.png",
+          "tag": "padrao"
+        },
+        {
+          "arquivo": "assets/pessoas/masculino/hugo__serio.png",
+          "tag": "serio"
+        }
+      ]
     },
     {
       "id": "fabrizio-angileri",
@@ -82,7 +150,13 @@
       "subcategoria": "Lateral-Esquerdo",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/fabrizio-angileri.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/fabrizio-angileri__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "andre-ramalho",
@@ -91,7 +165,13 @@
       "subcategoria": "Zagueiro",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/andre-ramalho.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/andre-ramalho__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "gustavo-henrique",
@@ -100,7 +180,13 @@
       "subcategoria": "Zagueiro",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/gustavo-henrique.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/gustavo-henrique__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "felix-torres",
@@ -118,7 +204,13 @@
       "subcategoria": "Zagueiro",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/gabriel-paulista.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/gabriel-paulista__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "joao-pedro-tchoca",
@@ -136,7 +228,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/rodrigo-garro.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/rodrigo-garro__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "breno-bidon",
@@ -145,7 +243,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/breno-bidon.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/breno-bidon__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "raniele",
@@ -154,7 +258,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/raniele.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/raniele__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "charles",
@@ -163,7 +273,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/charles.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/charles__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "andre-carrillo",
@@ -172,7 +288,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/andre-carrillo.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/andre-carrillo__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "alex-santana",
@@ -181,7 +303,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/alex-santana.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/alex-santana__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "allan",
@@ -190,7 +318,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/allan.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/allan__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "matheus-pereira",
@@ -199,7 +333,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/matheus-pereira.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/matheus-pereira__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "andre",
@@ -208,7 +348,21 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/andre.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/andre__comemorando.png",
+          "tag": "comemorando"
+        },
+        {
+          "arquivo": "assets/pessoas/masculino/andre__padrao.png",
+          "tag": "padrao"
+        },
+        {
+          "arquivo": "assets/pessoas/masculino/andre__serio.png",
+          "tag": "serio"
+        }
+      ]
     },
     {
       "id": "dieguinho",
@@ -217,7 +371,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/dieguinho.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/dieguinho__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "memphis-depay",
@@ -235,7 +395,13 @@
       "subcategoria": "Atacante",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/yuri-alberto.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/yuri-alberto__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "pedro-raul",
@@ -244,7 +410,13 @@
       "subcategoria": "Atacante",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/pedro-raul.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/pedro-raul__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "vitinho",
@@ -253,7 +425,13 @@
       "subcategoria": "Atacante",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/vitinho.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/vitinho__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "kayke",
@@ -262,7 +440,13 @@
       "subcategoria": "Atacante",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/kayke.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/kayke__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "kaio-cesar",
@@ -271,7 +455,13 @@
       "subcategoria": "Atacante",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/kaio-cesar.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/kaio-cesar__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "gui-negao",
@@ -280,7 +470,13 @@
       "subcategoria": "Atacante",
       "status": "ativo",
       "arquivo": "assets/pessoas/masculino/gui-negao.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/masculino/gui-negao__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "zakaria-labyad",
@@ -307,7 +503,13 @@
       "subcategoria": "Goleira",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/lele.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/lele__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "ana-morganti",
@@ -316,7 +518,13 @@
       "subcategoria": "Goleira",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/ana-morganti.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/ana-morganti__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "nicole-ramos",
@@ -334,7 +542,13 @@
       "subcategoria": "Goleira",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/rillary.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/rillary__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "tamires",
@@ -343,7 +557,13 @@
       "subcategoria": "Defensora",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/tamires.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/tamires__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "gi-fernandes",
@@ -352,7 +572,13 @@
       "subcategoria": "Defensora",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/gi-fernandes.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/gi-fernandes__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "thais-ferreira",
@@ -361,7 +587,13 @@
       "subcategoria": "Defensora",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/thais-ferreira.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/thais-ferreira__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "thais-regina",
@@ -370,7 +602,13 @@
       "subcategoria": "Defensora",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/thais-regina.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/thais-regina__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "erika",
@@ -379,7 +617,13 @@
       "subcategoria": "Defensora",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/erika.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/erika__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "agustina-barroso",
@@ -397,7 +641,13 @@
       "subcategoria": "Defensora",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/duda-mineira.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/duda-mineira__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "leticia-teles",
@@ -415,7 +665,13 @@
       "subcategoria": "Defensora",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/juliete.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/juliete__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "rafa-rocha",
@@ -433,7 +689,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/gabi-zanotti.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/gabi-zanotti__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "vic-albuquerque",
@@ -442,7 +704,17 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/vic-albuquerque.png",
-      "hasAsset": true
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/vic-albuquerque.png",
+          "tag": "padrao"
+        },
+        {
+          "arquivo": "assets/pessoas/feminino/vic-albuquerque__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "duda-sampaio",
@@ -451,7 +723,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/duda-sampaio.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/duda-sampaio__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "ana-vitoria",
@@ -460,7 +738,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/ana-vitoria.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/ana-vitoria__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "andressa-alves",
@@ -469,7 +753,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/andressa-alves.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/andressa-alves__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "dayana-rodriguez",
@@ -478,7 +768,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/dayana-rodriguez.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/dayana-rodriguez__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "leticia-monteiro",
@@ -487,7 +783,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/leticia-monteiro.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/leticia-monteiro__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "paola-garcia",
@@ -496,7 +798,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/paola-garcia.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/paola-garcia__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "ivana-fuso",
@@ -505,7 +813,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/ivana-fuso.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/ivana-fuso__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "belen-aquino",
@@ -514,7 +828,13 @@
       "subcategoria": "Meio-Campista",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/belen-aquino.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/belen-aquino__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "nicole-marussi",
@@ -550,7 +870,13 @@
       "subcategoria": "Atacante",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/jaqueline.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/jaqueline__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "carol-nogueira",
@@ -559,7 +885,13 @@
       "subcategoria": "Atacante",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/carol-nogueira.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/carol-nogueira__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "gisela-robledo",
@@ -568,7 +900,13 @@
       "subcategoria": "Atacante",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/gisela-robledo.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/gisela-robledo__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "jhonson",
@@ -577,7 +915,13 @@
       "subcategoria": "Atacante",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/jhonson.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/jhonson__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "ariel-godoi",
@@ -586,7 +930,13 @@
       "subcategoria": "Atacante",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/ariel-godoi.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/ariel-godoi__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "rhaizza",
@@ -595,7 +945,13 @@
       "subcategoria": "Atacante",
       "status": "ativo",
       "arquivo": "assets/pessoas/feminino/rhaizza.png",
-      "hasAsset": false
+      "hasAsset": true,
+      "assets": [
+        {
+          "arquivo": "assets/pessoas/feminino/rhaizza__padrao.png",
+          "tag": "padrao"
+        }
+      ]
     },
     {
       "id": "ellen",
