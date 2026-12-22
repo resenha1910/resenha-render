@@ -1,34 +1,34 @@
 {
-  "title": "Lúcio Blanco volta ao Corinthians para chefiar Neo Química Arena",
+  "title": "Matheus Bidu acelera recuperação para reforçar o Corinthians em 2027",
   "headline": "",
-  "summary": "Lucio Blanco retorna ao Corinthians para chefiar a Neo Química Arena a partir de janeiro de 2027 após ser inocentado em sindicância.",
-  "source": "ge",
-  "cta": "Deixe seu like, comente o que achou e siga o canal para não perder nada do Timão!",
-  "text": "Lúcio Blanco está de volta para chefiar a Neo Química Arena! Faaala Fiel! O administrador retorna ao Corinthians a convite do presidente eleito Sérgio Janikian. Ele tem mais de 20 anos de serviços prestados ao clube. Lúcio Blanco havia sido demitido em outubro de 2025 na gestão do presidente licenciado Osmar Stabile. Na época, ele foi acusado de tratar de forma agressiva uma funcionária durante um evento. Porém, a sindicância interna do Corinthians não comprovou as acusações e o inocentou. A informação do retorno foi publicada pelo Meu Timão e confirmada pelo ge. A partir de janeiro de 2027, ele terá a missão de aumentar as receitas da Neo Química Arena. O administrador também deverá trazer novos eventos para o estádio corinthiano. Lúcio Blanco vai substituir Ricardo Okabe. Ricardo Okabe foi recentemente demitido da função por determinação de Sérgio Janikian. Deixe seu like, comente o que achou e siga o canal para não perder nada do Timão!",
-  "narration": "Lúcio Blanco está de volta para chefiar a Neo Química Arena! Faaala Fiel! O administrador retorna ao Corinthians a convite do presidente eleito Sérgio Janikian. Ele tem mais de 20 anos de serviços prestados ao clube. Lúcio Blanco havia sido demitido em outubro de 2025 na gestão do presidente licenciado Osmar Stabile. Na época, ele foi acusado de tratar de forma agressiva uma funcionária durante um evento. Porém, a sindicância interna do Corinthians não comprovou as acusações e o inocentou. A informação do retorno foi publicada pelo Meu Timão e confirmada pelo ge. A partir de janeiro de 2027, ele terá a missão de aumentar as receitas da Neo Química Arena. O administrador também deverá trazer novos eventos para o estádio corinthiano. Lúcio Blanco vai substituir Ricardo Okabe. Ricardo Okabe foi recentemente demitido da função por determinação de Sérgio Janikian. Deixe seu like, comente o que achou e siga o canal para não perder nada do Timão!",
+  "summary": "Matheus Bidu passou por cirurgia de hérnia inguinal e já iniciou a fisioterapia nas férias para estar na reapresentação do Corinthians em janeiro.",
+  "source": "Ge",
+  "cta": "Deixe seu comentário, curta o vídeo e siga o canal para não perder nada do Corinthians!",
+  "text": "Isso vai acelerar a volta do lateral no Timão! Faaala Fiel! Matheus Bidu já iniciou o processo de recuperação após passar por cirurgia. O lateral operou uma hérnia inguinal em São Paulo no último dia treze de dezembro. Peça chave para evitar o rebaixamento no Campeonato Brasileiro, Bidu adiou a cirurgia para ajudar a equipe na reta final. Agora, durante as férias, o jogador trabalha focado com o fisioterapeuta Amil Henrique. A reapresentação do elenco está marcada para o dia dois de janeiro no CT Joaquim Grava. O lateral comentou que está focado na recuperação e trabalhando para voltar da melhor forma. Matheus Bidu veste a camisa do Corinthians desde dois mil e vinte e três. Ele soma cento e setenta e seis partidas e quatorze gols marcados pelo clube. O contrato do jogador com o Timão é válido até o final de dois mil e vinte e sete. Deixe seu comentário, curta o vídeo e siga o canal para não perder nada do Corinthians!",
+  "narration": "Isso vai acelerar a volta do lateral no Timão! Faaala Fiel! Matheus Bidu já iniciou o processo de recuperação após passar por cirurgia. O lateral operou uma hérnia inguinal em São Paulo no último dia treze de dezembro. Peça chave para evitar o rebaixamento no Campeonato Brasileiro, Bidu adiou a cirurgia para ajudar a equipe na reta final. Agora, durante as férias, o jogador trabalha focado com o fisioterapeuta Amil Henrique. A reapresentação do elenco está marcada para o dia dois de janeiro no CT Joaquim Grava. O lateral comentou que está focado na recuperação e trabalhando para voltar da melhor forma. Matheus Bidu veste a camisa do Corinthians desde dois mil e vinte e três. Ele soma cento e setenta e seis partidas e quatorze gols marcados pelo clube. O contrato do jogador com o Timão é válido até o final de dois mil e vinte e sete. Deixe seu comentário, curta o vídeo e siga o canal para não perder nada do Corinthians!",
   "keywords": [
+    "Matheus Bidu",
     "Corinthians",
-    "Neo Química Arena",
-    "Lúcio Blanco",
-    "Sérgio Janikian",
-    "Parque São Jorge",
-    "Osmar Stabile",
-    "Meu Timão",
-    "ge",
-    "Ricardo Okabe",
-    "futebol"
+    "Timão",
+    "reapresentação",
+    "fisioterapia",
+    "hérnia inguinal",
+    "cirurgia",
+    "CT Joaquim Grava",
+    "Campeonato Brasileiro",
+    "2027"
   ],
   "scenes": [
     {
       "sceneNumber": 1,
       "spriteId": "S1",
-      "text": "Lúcio Blanco está de volta para chefiar a Neo Química Arena!",
-      "spriteDescription": "Lúcio Blanco, terno cinza, braços cruzados, rosto em sombra total",
+      "text": "Isso vai acelerar a volta do lateral no Timão!",
+      "spriteDescription": "Matheus Bidu, camisa preta do Corinthians, braços cruzados, rosto em sombra total",
       "motionGraphics": {
         "enabled": true,
-        "type": "emphasis",
-        "description": "Destaca o retorno para a Arena",
-        "text": "Lúcio Blanco está de volta",
+        "type": "warning",
+        "description": "Destaque para a recuperação do lateral",
+        "text": "Isso vai acelerar a volta do lateral no Timão!",
         "position": "center",
         "animation": "fade-in",
         "duration": 0.6,
@@ -45,10 +45,10 @@
       "motionGraphics": {
         "enabled": true,
         "type": "label",
-        "description": "Saudação à torcida",
+        "description": "Saudação à Fiel",
         "text": "Faaala Fiel!",
-        "position": "bottom",
-        "animation": "slide-up",
+        "position": "center",
+        "animation": "pop",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
@@ -58,8 +58,8 @@
     {
       "sceneNumber": 3,
       "spriteId": "S3",
-      "text": "O administrador retorna ao Corinthians a convite do presidente eleito Sérgio Janikian.",
-      "spriteDescription": "Sérgio Janikian, terno preto, postura firme, rosto em sombra total",
+      "text": "Matheus Bidu já iniciou o processo de recuperação após passar por cirurgia.",
+      "spriteDescription": "Matheus Bidu, agasalho preto do Corinthians, fazendo exercício de fisioterapia, rosto em sombra total",
       "motionGraphics": {
         "enabled": true,
         "type": "none",
@@ -76,15 +76,33 @@
     {
       "sceneNumber": 4,
       "spriteId": "S4",
-      "text": "Ele tem mais de 20 anos de serviços prestados ao clube.",
-      "spriteDescription": "Escudo oficial do Corinthians em relevo",
+      "text": "O lateral operou uma hérnia inguinal em São Paulo no último dia treze de dezembro.",
+      "spriteDescription": "Matheus Bidu, camisa preta do Corinthians, segurando bola de futebol, rosto em sombra total",
       "motionGraphics": {
         "enabled": true,
         "type": "number-highlight",
-        "description": "Destaca o tempo de serviços",
-        "text": "20 anos",
+        "description": "Data da cirurgia",
+        "text": "treze de dezembro",
+        "position": "bottom",
+        "animation": "slide-up",
+        "duration": 0.6,
+        "accentColor": "red",
+        "elements": []
+      },
+      "effect": "push"
+    },
+    {
+      "sceneNumber": 5,
+      "spriteId": "S5",
+      "text": "Peça chave para evitar o rebaixamento no Campeonato Brasileiro,",
+      "spriteDescription": "Escudo oficial do Corinthians em detalhes cinza e branco",
+      "motionGraphics": {
+        "enabled": true,
+        "type": "emphasis",
+        "description": "Destaque na reta final",
+        "text": "Campeonato Brasileiro",
         "position": "center",
-        "animation": "zoom-in",
+        "animation": "fade-in",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
@@ -92,10 +110,10 @@
       "effect": "slow-zoom"
     },
     {
-      "sceneNumber": 5,
-      "spriteId": "S5",
-      "text": "Lúcio Blanco havia sido demitido em outubro de 2025 na gestão do presidente licenciado Osmar Stabile.",
-      "spriteDescription": "Osmar Stabile, camisa social cinza, braços ao lado do corpo, rosto em sombra total",
+      "sceneNumber": 6,
+      "spriteId": "S6",
+      "text": "Bidu adiou a cirurgia para ajudar a equipe na reta final.",
+      "spriteDescription": "Matheus Bidu, camisa preta do Corinthians, postura firme, rosto em sombra total",
       "motionGraphics": {
         "enabled": true,
         "type": "none",
@@ -107,37 +125,19 @@
         "accentColor": "red",
         "elements": []
       },
-      "effect": "push"
-    },
-    {
-      "sceneNumber": 6,
-      "spriteId": "S6",
-      "text": "Na época, ele foi acusado de tratar de forma agressiva uma funcionária durante um evento.",
-      "spriteDescription": "Lúcio Blanco, camisa preta, mãos para frente, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "warning",
-        "description": "Alerta sobre a acusação",
-        "text": "acusado",
-        "position": "center",
-        "animation": "fade-in",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
       "effect": "zoom"
     },
     {
       "sceneNumber": 7,
       "spriteId": "S7",
-      "text": "Porém, a sindicância interna do Corinthians não comprovou as acusações e o inocentou.",
-      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza",
+      "text": "Agora, durante as férias, o jogador trabalha focado com o fisioterapeuta Amil Henrique.",
+      "spriteDescription": "Matheus Bidu, agasalho preto do Corinthians, alongando os braços, rosto em sombra total",
       "motionGraphics": {
         "enabled": true,
-        "type": "emphasis",
-        "description": "Destaca a inocência",
-        "text": "inocentou",
-        "position": "center",
+        "type": "underline",
+        "description": "Fisioterapeuta citado",
+        "text": "Amil Henrique",
+        "position": "bottom",
         "animation": "slide-up",
         "duration": 0.6,
         "accentColor": "red",
@@ -148,15 +148,15 @@
     {
       "sceneNumber": 8,
       "spriteId": "S8",
-      "text": "A informação do retorno foi publicada pelo Meu Timão e confirmada pelo ge.",
-      "spriteDescription": "Smartphone estilizado em preto e branco exibindo tela neutra",
+      "text": "A reapresentação do elenco está marcada para o dia dois de janeiro no CT Joaquim Grava.",
+      "spriteDescription": "Matheus Bidu, camisa preta do Corinthians, apontando para frente, rosto em sombra total",
       "motionGraphics": {
         "enabled": true,
-        "type": "label",
-        "description": "Fonte da notícia",
-        "text": "ge",
-        "position": "bottom",
-        "animation": "fade-in",
+        "type": "number-highlight",
+        "description": "Data da reapresentação",
+        "text": "dois de janeiro",
+        "position": "center",
+        "animation": "pop",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
@@ -166,26 +166,8 @@
     {
       "sceneNumber": 9,
       "spriteId": "S9",
-      "text": "A partir de janeiro de 2027, ele terá a missão de aumentar as receitas da Neo Química Arena.",
-      "spriteDescription": "Neo Química Arena estilizada em miniatura monocromática",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "number-highlight",
-        "description": "Destaca a data",
-        "text": "janeiro de 2027",
-        "position": "center",
-        "animation": "zoom-in",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "slow-zoom"
-    },
-    {
-      "sceneNumber": 10,
-      "spriteId": "S10",
-      "text": "O administrador também deverá trazer novos eventos para o estádio corinthiano.",
-      "spriteDescription": "Lúcio Blanco, terno cinza, pastas na mão, rosto em sombra total",
+      "text": "O lateral comentou que está focado na recuperação e trabalhando para voltar da melhor forma.",
+      "spriteDescription": "Matheus Bidu, camisa preta do Corinthians, braços cruzados, rosto em sombra total",
       "motionGraphics": {
         "enabled": true,
         "type": "none",
@@ -200,17 +182,35 @@
       "effect": "push"
     },
     {
-      "sceneNumber": 11,
-      "spriteId": "S11",
-      "text": "Lúcio Blanco vai substituir Ricardo Okabe.",
-      "spriteDescription": "Lúcio Blanco, camisa preta social, postura ereta, rosto em sombra total",
+      "sceneNumber": 10,
+      "spriteId": "S10",
+      "text": "Matheus Bidu veste a camisa do Corinthians desde dois mil e vinte e três.",
+      "spriteDescription": "Matheus Bidu, camisa preta do Corinthians com escudo, rosto em sombra total",
       "motionGraphics": {
         "enabled": true,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
+        "type": "number-highlight",
+        "description": "Ano de chegada",
+        "text": "dois mil e vinte e três",
+        "position": "bottom",
+        "animation": "fade-in",
+        "duration": 0.6,
+        "accentColor": "red",
+        "elements": []
+      },
+      "effect": "slow-zoom"
+    },
+    {
+      "sceneNumber": 11,
+      "spriteId": "S11",
+      "text": "Ele soma cento e setenta e seis partidas e quatorze gols marcados pelo clube.",
+      "spriteDescription": "Matheus Bidu, comemoração de gol, braços erguidos, rosto em sombra total",
+      "motionGraphics": {
+        "enabled": true,
+        "type": "number-highlight",
+        "description": "Número de partidas",
+        "text": "cento e setenta e seis partidas",
+        "position": "center",
+        "animation": "slide-up",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
@@ -220,15 +220,15 @@
     {
       "sceneNumber": 12,
       "spriteId": "S12",
-      "text": "Ricardo Okabe foi recentemente demitido da função por determinação de Sérgio Janikian.",
-      "spriteDescription": "Ricardo Okabe, terno cinza escuro, braços cruzados, rosto em sombra total",
+      "text": "O contrato do jogador com o Timão é válido até o final de dois mil e vinte e sete.",
+      "spriteDescription": "Escudo oficial do Corinthians em alto contraste",
       "motionGraphics": {
         "enabled": true,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
+        "type": "number-highlight",
+        "description": "Validade do contrato",
+        "text": "dois mil e vinte e sete",
+        "position": "bottom",
+        "animation": "pop",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
@@ -238,20 +238,20 @@
     {
       "sceneNumber": 13,
       "spriteId": "S13",
-      "text": "Deixe seu like, comente o que achou e siga o canal para não perder nada do Timão!",
-      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza",
+      "text": "Deixe seu comentário, curta o vídeo e siga o canal para não perder nada do Corinthians!",
+      "spriteDescription": "Escudo oficial do Corinthians estilizado em preto e branco",
       "motionGraphics": {
         "enabled": true,
         "type": "card",
-        "description": "Chamada para ação final",
-        "text": "Deixe seu like",
-        "position": "bottom",
-        "animation": "slide-up",
+        "description": "Chamada para ação",
+        "text": "Deixe seu comentário, curta o vídeo e siga o canal para não perder nada do Corinthians!",
+        "position": "center",
+        "animation": "fade-in",
         "duration": 0.6,
         "accentColor": "red",
         "elements": []
       },
-      "effect": "slow-zoom"
+      "effect": "zoom"
     }
   ],
   "sceneCount": 13,
