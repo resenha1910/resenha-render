@@ -1,385 +1,86 @@
 {
-  "title": "Corinthians paga vale-alimentação de Natal dos funcionários",
-  "headline": "",
-  "summary": "O Corinthians quitou o vale-alimentação de Natal com atraso para os funcionários, mas continua com pendências financeiras com o elenco e funcionários, em meio a um cenário de déficit recorde.",
-  "source": "Ge",
-  "cta": "Deixe seu comentário aqui embaixo, curta o vídeo e siga o canal para não perder nenhuma novidade do Corinthians!",
-  "text": "Isso preocupa a Fiel! Faaala Fiel! O Corinthians pagou nesta quarta-feira o vale-alimentação de Natal para os funcionários do clube. O benefício é no valor de trezentos reais por pessoa. Mas o pagamento veio com atraso, pois deveria ter saído na semana passada. E a situação financeira segue complicada. O Timão ainda deve a segunda parcela do décimo terceiro salário aos trabalhadores. Esse dinheiro deveria ter sido depositado na última sexta-feira. Além disso, o clube tem outras pendências graves. O Corinthians deve cinco meses de direitos de imagem ao elenco profissional masculino. Também há um mês de salário em carteira atrasado para os atletas. Os jogadores ainda acumulam débitos em relação a férias e premiações esportivas. No aspecto administrativo, o cenário é de alerta total. A previsão é fechar o ano com um déficit histórico de trezentos e oitenta e seis milhões de reais. Para tentar aliviar as contas, a diretoria buscou novas receitas recentemente. Houve um adiantamento de trinta milhões com a Ticketmaster após contrato assinado pelo presidente em exercício Armando Mendonça. Também ocorreu a renovação de patrocínio com o banco BMG por sete milhões de reais. E um novo acordo com a Ademicon no valor de vinte e quatro milhões de reais divididos em três anos. Apesar dessas entradas, o clube ainda não conseguiu quitar todas as dívidas. A gestão agora aguarda o depósito de sessenta e cinco milhões de reais de um acordo negociado pelo presidente eleito Sérgio Janikian. Vamos acompanhar todos os detalhes dessa crise financeira nos bastidores do Timão. Deixe seu comentário aqui embaixo, curta o vídeo e siga o canal para não perder nenhuma novidade do Corinthians!",
-  "narration": "Isso preocupa a Fiel! Faaala Fiel! O Corinthians pagou nesta quarta-feira o vale-alimentação de Natal para os funcionários do clube. O benefício é no valor de trezentos reais por pessoa. Mas o pagamento veio com atraso, pois deveria ter saído na semana passada. E a situação financeira segue complicada. O Timão ainda deve a segunda parcela do décimo terceiro salário aos trabalhadores. Esse dinheiro deveria ter sido depositado na última sexta-feira. Além disso, o clube tem outras pendências graves. O Corinthians deve cinco meses de direitos de imagem ao elenco profissional masculino. Também há um mês de salário em carteira atrasado para os atletas. Os jogadores ainda acumulam débitos em relação a férias e premiações esportivas. No aspecto administrativo, o cenário é de alerta total. A previsão é fechar o ano com um déficit histórico de trezentos e oitenta e seis milhões de reais. Para tentar aliviar as contas, a diretoria buscou novas receitas recentemente. Houve um adiantamento de trinta milhões com a Ticketmaster após contrato assinado pelo presidente em exercício Armando Mendonça. Também ocorreu a renovação de patrocínio com o banco BMG por sete milhões de reais. E um novo acordo com a Ademicon no valor de vinte e quatro milhões de reais divididos em três anos. Apesar dessas entradas, o clube ainda não conseguiu quitar todas as dívidas. A gestão agora aguarda o depósito de sessenta e cinco milhões de reais de um acordo negociado pelo presidente eleito Sérgio Janikian. Vamos acompanhar todos os detalhes dessa crise financeira nos bastidores do Timão. Deixe seu comentário aqui embaixo, curta o vídeo e siga o canal para não perder nenhuma novidade do Corinthians!",
+  "title": "Corinthians livra-se de seis punições na FIFA e evita perda de pontos",
+  "summary": "O Corinthians quitou pendências financeiras e teve seis transfer bans retirados do sistema da FIFA nesta quarta-feira. O clube agora foca em resolver os dois bloqueios restantes para poder registrar novos jogadores.",
+  "source": "GE",
+  "text": "Seis punições da FIFA caíram para o Timão. Faaala Fiel! O sistema foi atualizado agora mesmo. O clube passou de oito para dois bloqueios ativos. Isso elimina o risco de perder seis pontos no Brasileirão. O prazo limite da entidade terminava em trinta e um de dezembro. As sanções quitadas envolviam o empresário de André Carrillo. Valores também foram pagos ao técnico Vítor Pereira. A comissão técnica portuguesa recebeu os valores atrasados. O montante total quitado chegou a um milhão de dólares. Acordos comerciais permitiram a quitação em duas etapas. A Ticketmaster ajudou a pagar a primeira parte. O Banco BMG financiou o restante com antecipação. A entidade confirmou a baixa nesta quarta-feira. Mas atenção, ainda restam duas pendências na plataforma. Os volantes Charles e José Martínez geraram essas travas. A dívida remanescente soma cerca de quatorze milhões de reais. Comente se a diretoria resolve isso antes de janeiro!",
   "keywords": [
+    "transfer ban",
+    "FIFA",
     "Corinthians",
-    "Yuri Alberto",
-    "Osmar Stabile",
-    "Armando Mendonça",
-    "Sérgio Janikian",
-    "Ticketmaster",
-    "BMG",
-    "Ademicon",
-    "Parque São Jorge",
-    "futebol"
+    "punições",
+    "dívidas",
+    "Charles",
+    "José Martínez",
+    "Campeonato Brasileiro"
   ],
   "scenes": [
     {
-      "sceneNumber": 1,
-      "spriteId": "S1",
-      "text": "Isso preocupa a Fiel! Faaala Fiel!",
-      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza, centralizado, volume 3D",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "warning",
-        "description": "Destaca a chamada da Fiel",
-        "text": "Isso preocupa a Fiel!",
-        "position": "center",
-        "animation": "fade-in",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "zoom"
+      "text": "Seis punições da FIFA caíram para o Timão.",
+      "spriteDescription": "Escudo do Corinthians em preto, branco e cinza sobre fundo neutro"
     },
     {
-      "sceneNumber": 2,
-      "spriteId": "S2",
-      "text": "O Corinthians pagou nesta quarta-feira o vale-alimentação de Natal para os funcionários do clube.",
-      "spriteDescription": "Funcionário, camisa social preta, segurando vale de papel, braços estendidos, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "pan-left"
+      "text": "Faaala Fiel! O sistema foi atualizado agora mesmo.",
+      "spriteDescription": "Mão segurando um smartphone moderno com tela apagada"
     },
     {
-      "sceneNumber": 3,
-      "spriteId": "S3",
-      "text": "O benefício é no valor de trezentos reais por pessoa.",
-      "spriteDescription": "Nota de dinheiro estilizada em preto e branco, formato retangular, exibida na mão, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "number-highlight",
-        "description": "Destaca o valor",
-        "text": "trezentos reais",
-        "position": "center",
-        "animation": "scale",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "zoom"
+      "text": "O clube passou de oito para dois bloqueios ativos.",
+      "spriteDescription": "Calendário de parede com destaque para o número vinte e três"
     },
     {
-      "sceneNumber": 4,
-      "spriteId": "S4",
-      "text": "Mas o pagamento veio com atraso, pois deveria ter saído na semana passada.",
-      "spriteDescription": "Relógio de pulso redondo analógico em preto e cinza, pulseira preta, exibido na mão, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "pan-right"
+      "text": "Isso elimina o risco de perder seis pontos no Brasileirão.",
+      "spriteDescription": "Tabela de classificação esportiva impressa em papel branco"
     },
     {
-      "sceneNumber": 5,
-      "spriteId": "S5",
-      "text": "E a situação financeira segue complicada.",
-      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza, inclinado, contornos marcados",
-      "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "slow-zoom"
+      "text": "O prazo limite da entidade terminava em trinta e um de dezembro.",
+      "spriteDescription": "Relógio de pulso analógico com pulseira de couro preto"
     },
     {
-      "sceneNumber": 6,
-      "spriteId": "S6",
-      "text": "O Timão ainda deve a segunda parcela do décimo terceiro salário aos trabalhadores.",
-      "spriteDescription": "Funcionário, jaqueta preta do Corinthians, braços cruzados, postura séria, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "label",
-        "description": "Destaca o décimo terceiro",
-        "text": "décimo terceiro salário",
-        "position": "bottom",
-        "animation": "slide-up",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "push"
+      "text": "As sanções quitadas envolviam o empresário de André Carrillo.",
+      "spriteDescription": "Contrato assinado com espaço visível para rubrica e carimbo"
     },
     {
-      "sceneNumber": 7,
-      "spriteId": "S7",
-      "text": "Esse dinheiro deveria ter sido depositado na última sexta-feira.",
-      "spriteDescription": "Calendário de parede com folha destacada em preto e branco, suspenso por mãos, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "zoom"
+      "text": "Valores também foram pagos ao técnico Vítor Pereira.",
+      "spriteDescription": "Prancheta tática de futebol com caneta esferográfica preta"
     },
     {
-      "sceneNumber": 8,
-      "spriteId": "S8",
-      "text": "Além disso, o clube tem outras pendências graves.",
-      "spriteDescription": "Documento em papel timbrado em preto e branco, segurado por mãos, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "pan-left"
+      "text": "A comissão técnica portuguesa recebeu os valores atrasados.",
+      "spriteDescription": "Grupo de jogadores perfilados durante sessão de treinamento"
     },
     {
-      "sceneNumber": 9,
-      "spriteId": "S9",
-      "text": "O Corinthians deve cinco meses de direitos de imagem ao elenco profissional masculino.",
-      "spriteDescription": "Jogador de futebol, camisa preta do Corinthians, calção preto, braços cruzados, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "number-highlight",
-        "description": "Destaca o tempo de atraso",
-        "text": "cinco meses",
-        "position": "center",
-        "animation": "fade-in",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "push"
+      "text": "O montante total quitado chegou a um milhão de dólares.",
+      "spriteDescription": "Maço de notas de dinheiro amarrado com elástico de borracha"
     },
     {
-      "sceneNumber": 10,
-      "spriteId": "S10",
-      "text": "Também há um mês de salário em carteira atrasado para os atletas.",
-      "spriteDescription": "Carteira de trabalho fechada em preto e cinza, sobreposta ao escudo do Corinthians, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "slow-zoom"
+      "text": "Acordos comerciais permitiram a quitação em duas etapas.",
+      "spriteDescription": "Microfone de imprensa posicionado sobre mesa de madeira"
     },
     {
-      "sceneNumber": 11,
-      "spriteId": "S11",
-      "text": "Os jogadores ainda acumulam débitos em relação a férias e premiações esportivas.",
-      "spriteDescription": "Jogador de futebol, camisa preta do Corinthians, mãos na cintura, postura firme, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "zoom"
+      "text": "A Ticketmaster ajudou a pagar a primeira parte.",
+      "spriteDescription": "Ingresso de partida de futebol rasgado ao meio"
     },
     {
-      "sceneNumber": 12,
-      "spriteId": "S12",
-      "text": "No aspecto administrativo, o cenário é de alerta total.",
-      "spriteDescription": "Osmar Stabile, terno formal preto, camisa branca, gravata preta, postura ereta, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "warning",
-        "description": "Alerta administrativo",
-        "text": "alerta total",
-        "position": "center",
-        "animation": "shake",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "pan-right"
+      "text": "O Banco BMG financiou o restante com antecipação.",
+      "spriteDescription": "Cartão bancário de plástico cinza com chip metálico visível"
     },
     {
-      "sceneNumber": 13,
-      "spriteId": "S13",
-      "text": "A previsão é fechar o ano com um déficit histórico de trezentos e oitenta e seis milhões de reais.",
-      "spriteDescription": "Gráfico financeiro descendente em preto e branco, setas apontando para baixo, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "number-highlight",
-        "description": "Destaca o déficit",
-        "text": "trezentos e oitenta e seis milhões de reais",
-        "position": "bottom",
-        "animation": "scale",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "zoom"
+      "text": "A entidade confirmou a baixa nesta quarta-feira.",
+      "spriteDescription": "Apito esportivo metálico pendurado em cordão cinza"
     },
     {
-      "sceneNumber": 14,
-      "spriteId": "S14",
-      "text": "Para tentar aliviar as contas, a diretoria buscou novas receitas recentemente.",
-      "spriteDescription": "Armando Mendonça, terno preto formal, camisa branca, postura séria, braços cruzados, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "push"
+      "text": "Mas atenção, ainda restam duas pendências na plataforma.",
+      "spriteDescription": "Par de chuteiras de futebol pretas travadas no chão"
     },
     {
-      "sceneNumber": 15,
-      "spriteId": "S15",
-      "text": "Houve um adiantamento de trinta milhões com a Ticketmaster após contrato assinado pelo presidente em exercício Armando Mendonça.",
-      "spriteDescription": "Contrato comercial assinado em preto e branco, caneta preta sobre o papel, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "number-highlight",
-        "description": "Destaca o valor adiantado",
-        "text": "trinta milhões",
-        "position": "center",
-        "animation": "fade-in",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "slow-zoom"
+      "text": "Os volantes Charles e José Martínez geraram essas travas.",
+      "spriteDescription": "Maca de atendimento médico pronta em gramado sintético"
     },
     {
-      "sceneNumber": 16,
-      "spriteId": "S16",
-      "text": "También ocorreu a renovação de patrocínio com o banco BMG por sete milhões de reais.",
-      "spriteDescription": "Cartão bancário estilizado em preto e cinza, exibido por mãos, logotipo minimalista, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "pan-left"
+      "text": "A dívida remanescente soma cerca de quatorze milhões de reais.",
+      "spriteDescription": "Calculadora de mesa com visor digital de cristal líquido"
     },
     {
-      "sceneNumber": 17,
-      "spriteId": "S17",
-      "text": "E um novo acordo com a Ademicon no valor de vinte e quatro milhões de reais divididos em três anos.",
-      "spriteDescription": "Documento de parceria comercial em preto e branco, selo oficial estilizado, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "zoom"
-    },
-    {
-      "sceneNumber": 18,
-      "spriteId": "S18",
-      "text": "Apesar dessas entradas, o clube ainda não conseguiu quitar todas as dívidas.",
-      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza, rachaduras sutilis, alto contraste",
-      "motionGraphics": {
-        "enabled": false,
-        "type": "none",
-        "description": "",
-        "text": "",
-        "position": "",
-        "animation": "",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "push"
-    },
-    {
-      "sceneNumber": 19,
-      "spriteId": "S19",
-      "text": "A gestão agora aguarda o depósito de sessenta e cinco milhões de reais de um acordo negociado pelo presidente eleito Sérgio Janikian.",
-      "spriteDescription": "Sérgio Janikian, terno preto elegante, camisa branca, postura confiante, braços cruzados, rosto em sombra total",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "number-highlight",
-        "description": "Destaca o valor aguardado",
-        "text": "sessenta e cinco milhões de reais",
-        "position": "center",
-        "animation": "scale",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "slow-zoom"
-    },
-    {
-      "sceneNumber": 20,
-      "spriteId": "S20",
-      "text": "Vamos acompanhar todos os detalhes dessa crise financeira nos bastidores do Timão. Deixe seu comentário aqui embaixo, curta o vídeo e siga o canal para não perder nenhuma novidade do Corinthians!",
-      "spriteDescription": "Escudo oficial do Corinthians em preto, branco e cinza, centralizado, iluminação frontal dramática",
-      "motionGraphics": {
-        "enabled": true,
-        "type": "card",
-        "description": "CTA final",
-        "text": "siga o canal para não perder nenhuma novidade do Corinthians!",
-        "position": "center",
-        "animation": "bounce",
-        "duration": 0.6,
-        "accentColor": "red",
-        "elements": []
-      },
-      "effect": "zoom"
+      "text": "Comente se a diretoria resolve isso antes de janeiro!",
+      "spriteDescription": "Torcedor corinthiano de costas com camisa branca do clube"
     }
-  ],
-  "sceneCount": 20,
-  "durationEstimate": 80
+  ]
 }
