@@ -1,86 +1,90 @@
 {
-  "title": "Corinthians livra-se de seis punições na FIFA e evita perda de pontos",
-  "summary": "O Corinthians quitou pendências financeiras e teve seis transfer bans retirados do sistema da FIFA nesta quarta-feira. O clube agora foca em resolver os dois bloqueios restantes para poder registrar novos jogadores.",
+  "title": "Gui Negão fica no Corinthians em 2027? Entenda a reviravolta!",
+  "summary": "Gui Negão pode permanecer no Corinthians para a temporada de 2027 devido a dificuldades financeiras e um elenco reduzido. A diretoria e a comissão técnica reavaliam propostas recebidas pelo atacante.",
   "source": "GE",
-  "text": "Seis punições da FIFA caíram para o Timão. Faaala Fiel! O sistema foi atualizado agora mesmo. O clube passou de oito para dois bloqueios ativos. Isso elimina o risco de perder seis pontos no Brasileirão. O prazo limite da entidade terminava em trinta e um de dezembro. As sanções quitadas envolviam o empresário de André Carrillo. Valores também foram pagos ao técnico Vítor Pereira. A comissão técnica portuguesa recebeu os valores atrasados. O montante total quitado chegou a um milhão de dólares. Acordos comerciais permitiram a quitação em duas etapas. A Ticketmaster ajudou a pagar a primeira parte. O Banco BMG financiou o restante com antecipação. A entidade confirmou a baixa nesta quarta-feira. Mas atenção, ainda restam duas pendências na plataforma. Os volantes Charles e José Martínez geraram essas travas. A dívida remanescente soma cerca de quatorze milhões de reais. Comente se a diretoria resolve isso antes de janeiro!",
+  "text": "Gui Negão vai ficar no Corinthians? Faaala Fiel! Muita coisa mudou nos bastidores. Internacional, Novorizontino e turcos fizeram propostas oficiais. Mas a diretoria repensa a venda agora. O clube enfrenta sérias dificuldades financeiras atuais. Pagar dívidas impede novas e caras contratações. O setor ofensivo tem opções bem reduzidas. Yuri Alberto e Pedro Raul geram indefinições. Lingard também deve deixar o clube paulista. A estreia no Paulistão acontece em breve. O primeiro jogo será contra o Novorizontino. Tudo isso chega direto pelo GE. Clarence Seedorf precisa de peças no ataque. O transfer ban dificulta novos registros. Sem reposição, vender o jovem seria perigoso. O atacante pode enfim ganhar sequência importante. Gui Negão vira alternativa real para Seedorf. Ele fica ou sai? Deixe seu comentário!",
   "keywords": [
-    "transfer ban",
-    "FIFA",
+    "Gui Negão",
     "Corinthians",
-    "punições",
+    "Clarence Seedorf",
+    "Campeonato Paulista",
+    "mercado da bola",
     "dívidas",
-    "Charles",
-    "José Martínez",
-    "Campeonato Brasileiro"
+    "elenco",
+    "transfer ban"
   ],
   "scenes": [
     {
-      "text": "Seis punições da FIFA caíram para o Timão.",
-      "spriteDescription": "Escudo do Corinthians em preto, branco e cinza sobre fundo neutro"
+      "text": "Gui Negão vai ficar no Corinthians?",
+      "spriteDescription": "Escudo do Corinthians em preto, branco e cinza"
     },
     {
-      "text": "Faaala Fiel! O sistema foi atualizado agora mesmo.",
-      "spriteDescription": "Mão segurando um smartphone moderno com tela apagada"
+      "text": "Faaala Fiel! Muita coisa mudou nos bastidores.",
+      "spriteDescription": "Close de microfone com pedestal e botões"
     },
     {
-      "text": "O clube passou de oito para dois bloqueios ativos.",
-      "spriteDescription": "Calendário de parede com destaque para o número vinte e três"
+      "text": "Internacional, Novorizontino e turcos fizeram propostas oficiais.",
+      "spriteDescription": "Grupo de jogadores correndo no gramado"
     },
     {
-      "text": "Isso elimina o risco de perder seis pontos no Brasileirão.",
-      "spriteDescription": "Tabela de classificação esportiva impressa em papel branco"
+      "text": "Mas a diretoria repensa a venda agora.",
+      "spriteDescription": "Caneta tinteiro assinando um contrato impresso"
     },
     {
-      "text": "O prazo limite da entidade terminava em trinta e um de dezembro.",
-      "spriteDescription": "Relógio de pulso analógico com pulseira de couro preto"
+      "text": "O clube enfrenta sérias dificuldades financeiras atuais.",
+      "spriteDescription": "Pilha de notas de dinheiro sobre a mesa"
     },
     {
-      "text": "As sanções quitadas envolviam o empresário de André Carrillo.",
-      "spriteDescription": "Contrato assinado com espaço visível para rubrica e carimbo"
+      "text": "Pagar dívidas impede novas e caras contratações.",
+      "spriteDescription": "Relógio de pulso antigo marcando as horas"
     },
     {
-      "text": "Valores também foram pagos ao técnico Vítor Pereira.",
-      "spriteDescription": "Prancheta tática de futebol com caneta esferográfica preta"
+      "text": "O setor ofensivo tem opções bem reduzidas.",
+      "spriteDescription": "Chuteira preta apoiada sobre a grama sintética"
     },
     {
-      "text": "A comissão técnica portuguesa recebeu os valores atrasados.",
-      "spriteDescription": "Grupo de jogadores perfilados durante sessão de treinamento"
+      "text": "Yuri Alberto e Pedro Raul geram indefinições.",
+      "spriteDescription": "Gui Negão rosto em sombra total"
     },
     {
-      "text": "O montante total quitado chegou a um milhão de dólares.",
-      "spriteDescription": "Maço de notas de dinheiro amarrado com elástico de borracha"
+      "text": "Lingard também deve deixar o clube paulista.",
+      "spriteDescription": "Prancheta tática com marcações em branco"
     },
     {
-      "text": "Acordos comerciais permitiram a quitação em duas etapas.",
-      "spriteDescription": "Microfone de imprensa posicionado sobre mesa de madeira"
+      "text": "A estreia no Paulistão acontece em breve.",
+      "spriteDescription": "Calendário de parede com uma data marcada"
     },
     {
-      "text": "A Ticketmaster ajudou a pagar a primeira parte.",
-      "spriteDescription": "Ingresso de partida de futebol rasgado ao meio"
+      "text": "O primeiro jogo será contra o Novorizontino.",
+      "spriteDescription": "Apito prateado pendurado em um cordão"
     },
     {
-      "text": "O Banco BMG financiou o restante com antecipação.",
-      "spriteDescription": "Cartão bancário de plástico cinza com chip metálico visível"
+      "text": "Tudo isso chega direto pelo GE.",
+      "spriteDescription": "Tela de smartphone exibindo uma notícia esportiva"
     },
     {
-      "text": "A entidade confirmou a baixa nesta quarta-feira.",
-      "spriteDescription": "Apito esportivo metálico pendurado em cordão cinza"
+      "text": "Clarence Seedorf precisa de peças no ataque.",
+      "spriteDescription": "Treinador com braços cruzados olhando sério"
     },
     {
-      "text": "Mas atenção, ainda restam duas pendências na plataforma.",
-      "spriteDescription": "Par de chuteiras de futebol pretas travadas no chão"
+      "text": "O transfer ban dificulta novos registros.",
+      "spriteDescription": "Cadeado fechado com corrente de metal forte"
     },
     {
-      "text": "Os volantes Charles e José Martínez geraram essas travas.",
-      "spriteDescription": "Maca de atendimento médico pronta em gramado sintético"
+      "text": "Sem reposição, vender o jovem seria perigoso.",
+      "spriteDescription": "Maca médica vazia no centro do campo"
     },
     {
-      "text": "A dívida remanescente soma cerca de quatorze milhões de reais.",
-      "spriteDescription": "Calculadora de mesa com visor digital de cristal líquido"
+      "text": "O atacante pode enfim ganhar sequência importante.",
+      "spriteDescription": "Taça dourada brilhando sob luz forte"
     },
     {
-      "text": "Comente se a diretoria resolve isso antes de janeiro!",
-      "spriteDescription": "Torcedor corinthiano de costas com camisa branca do clube"
+      "text": "Gui Negão vira alternativa real para Seedorf.",
+      "spriteDescription": "Torcedores com as mãos erguidas no estádio"
+    },
+    {
+      "text": "Ele fica ou sai? Deixe seu comentário!",
+      "spriteDescription": "Smartphone mostrando ícones de redes sociais"
     }
   ]
 }
