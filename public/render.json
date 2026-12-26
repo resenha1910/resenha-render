@@ -1,90 +1,86 @@
 {
-  "title": "Gui Negão fica no Corinthians em 2027? Entenda a reviravolta!",
-  "summary": "Gui Negão pode permanecer no Corinthians para a temporada de 2027 devido a dificuldades financeiras e um elenco reduzido. A diretoria e a comissão técnica reavaliam propostas recebidas pelo atacante.",
-  "source": "GE",
-  "text": "Gui Negão vai ficar no Corinthians? Faaala Fiel! Muita coisa mudou nos bastidores. Internacional, Novorizontino e turcos fizeram propostas oficiais. Mas a diretoria repensa a venda agora. O clube enfrenta sérias dificuldades financeiras atuais. Pagar dívidas impede novas e caras contratações. O setor ofensivo tem opções bem reduzidas. Yuri Alberto e Pedro Raul geram indefinições. Lingard também deve deixar o clube paulista. A estreia no Paulistão acontece em breve. O primeiro jogo será contra o Novorizontino. Tudo isso chega direto pelo GE. Clarence Seedorf precisa de peças no ataque. O transfer ban dificulta novos registros. Sem reposição, vender o jovem seria perigoso. O atacante pode enfim ganhar sequência importante. Gui Negão vira alternativa real para Seedorf. Ele fica ou sai? Deixe seu comentário!",
+  "title": "Quem foi o jogador de linha que mais jogou no Corinthians?",
+  "summary": "O zagueiro Gustavo Henrique liderou os minutos em campo pelo Corinthians em 2026 e superou Memphis Depay no ranking.",
+  "source": "ge",
+  "text": "Gustavo Henrique superou Memphis Depay em minutos jogados. Faaala Fiel! Quem liderou o tempo em campo? O goleiro Hugo Souza jogou cinquenta e oito partidas. Foram cinco mil setecentos e setenta e seis minutos. Breno Bidon esteve em cinquenta e sete jogos. Matheuzinho participou de cinquenta e seis confrontos oficiais. Rodrigo Garro também jogou cinquenta e seis partidas. Matheus Bidu entrou em campo cinquenta e cinco vezes. Mas na linha o líder foi Gustavo Henrique. Ele somou cinco mil quatrocentos e quinze minutos. Foram cinquenta e quatro jogos disputados pelo zagueiro. Sua média foi de cem minutos por partida. Segundo o ge, ele ainda marcou nove gols. Isso fez de dois mil e vinte seis o artilheiro. Memphis Depay ficou apenas na vigésima posição geral. Ele teve longos períodos de afastamento por lesões. Qual zagueiro surpreendeu mais você nesta última temporada?",
   "keywords": [
-    "Gui Negão",
+    "Gustavo Henrique",
+    "Hugo Souza",
+    "Memphis Depay",
     "Corinthians",
-    "Clarence Seedorf",
-    "Campeonato Paulista",
-    "mercado da bola",
-    "dívidas",
-    "elenco",
-    "transfer ban"
+    "minutos",
+    "ranking",
+    "temporada",
+    "2026"
   ],
   "scenes": [
     {
-      "text": "Gui Negão vai ficar no Corinthians?",
+      "text": "Gustavo Henrique superou Memphis Depay em minutos jogados.",
+      "spriteDescription": "Zagueiro corinthiano Gustavo Henrique com rosto em sombra total"
+    },
+    {
+      "text": "Faaala Fiel! Quem liderou o tempo em campo?",
       "spriteDescription": "Escudo do Corinthians em preto, branco e cinza"
     },
     {
-      "text": "Faaala Fiel! Muita coisa mudou nos bastidores.",
-      "spriteDescription": "Close de microfone com pedestal e botões"
+      "text": "O goleiro Hugo Souza jogou cinquenta e oito partidas.",
+      "spriteDescription": "Goleiro Hugo Souza com rosto em sombra total"
     },
     {
-      "text": "Internacional, Novorizontino e turcos fizeram propostas oficiais.",
-      "spriteDescription": "Grupo de jogadores correndo no gramado"
+      "text": "Foram cinco mil setecentos e setenta e seis minutos.",
+      "spriteDescription": "Relógio digital mostrando contagem de tempo"
     },
     {
-      "text": "Mas a diretoria repensa a venda agora.",
-      "spriteDescription": "Caneta tinteiro assinando um contrato impresso"
+      "text": "Breno Bidon esteve em cinquenta e sete jogos.",
+      "spriteDescription": "Meia Breno Bidon com rosto em sombra total"
     },
     {
-      "text": "O clube enfrenta sérias dificuldades financeiras atuais.",
-      "spriteDescription": "Pilha de notas de dinheiro sobre a mesa"
+      "text": "Matheuzinho participou de cinquenta e seis confrontos oficiais.",
+      "spriteDescription": "Lateral Matheuzinho com rosto em sombra total"
     },
     {
-      "text": "Pagar dívidas impede novas e caras contratações.",
-      "spriteDescription": "Relógio de pulso antigo marcando as horas"
+      "text": "Rodrigo Garro também jogou cinquenta e seis partidas.",
+      "spriteDescription": "Meia Rodrigo Garro com rosto em sombra total"
     },
     {
-      "text": "O setor ofensivo tem opções bem reduzidas.",
-      "spriteDescription": "Chuteira preta apoiada sobre a grama sintética"
+      "text": "Matheus Bidu entrou em campo cinquenta e cinco vezes.",
+      "spriteDescription": "Lateral Matheus Bidu com rosto em sombra total"
     },
     {
-      "text": "Yuri Alberto e Pedro Raul geram indefinições.",
-      "spriteDescription": "Gui Negão rosto em sombra total"
+      "text": "Mas na linha o líder foi Gustavo Henrique.",
+      "spriteDescription": "Zagueiro corinthiano correndo no gramado"
     },
     {
-      "text": "Lingard também deve deixar o clube paulista.",
-      "spriteDescription": "Prancheta tática com marcações em branco"
+      "text": "Ele somou cinco mil quatrocentos e quinze minutos.",
+      "spriteDescription": "Prancheta tática com anotações numéricas"
     },
     {
-      "text": "A estreia no Paulistão acontece em breve.",
-      "spriteDescription": "Calendário de parede com uma data marcada"
+      "text": "Foram cinquenta e quatro jogos disputados pelo zagueiro.",
+      "spriteDescription": "Camisa com número impresso nas costas"
     },
     {
-      "text": "O primeiro jogo será contra o Novorizontino.",
-      "spriteDescription": "Apito prateado pendurado em um cordão"
+      "text": "Sua média foi de cem minutos por partida.",
+      "spriteDescription": "Calendário de mesa com marcações"
     },
     {
-      "text": "Tudo isso chega direto pelo GE.",
-      "spriteDescription": "Tela de smartphone exibindo uma notícia esportiva"
+      "text": "Segundo o ge, ele ainda marcou nove gols.",
+      "spriteDescription": "Microfone apoiado sobre uma mesa"
     },
     {
-      "text": "Clarence Seedorf precisa de peças no ataque.",
-      "spriteDescription": "Treinador com braços cruzados olhando sério"
+      "text": "Isso fez de dois mil e vinte seis o artilheiro.",
+      "spriteDescription": "Par de chuteiras pretas no chão"
     },
     {
-      "text": "O transfer ban dificulta novos registros.",
-      "spriteDescription": "Cadeado fechado com corrente de metal forte"
+      "text": "Memphis Depay ficou apenas na vigésima posição geral.",
+      "spriteDescription": "Atacante Memphis Depay com rosto em sombra total"
     },
     {
-      "text": "Sem reposição, vender o jovem seria perigoso.",
-      "spriteDescription": "Maca médica vazia no centro do campo"
+      "text": "Ele teve longos períodos de afastamento por lesões.",
+      "spriteDescription": "Maca médica dobrada em ambiente fechado"
     },
     {
-      "text": "O atacante pode enfim ganhar sequência importante.",
-      "spriteDescription": "Taça dourada brilhando sob luz forte"
-    },
-    {
-      "text": "Gui Negão vira alternativa real para Seedorf.",
-      "spriteDescription": "Torcedores com as mãos erguidas no estádio"
-    },
-    {
-      "text": "Ele fica ou sai? Deixe seu comentário!",
-      "spriteDescription": "Smartphone mostrando ícones de redes sociais"
+      "text": "Qual zagueiro surpreendeu mais você nesta última temporada?",
+      "spriteDescription": "Torcedores reunidos com as mãos levantadas"
     }
   ]
 }
