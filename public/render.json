@@ -1,82 +1,78 @@
 {
-  "title": "Joia da base do Corinthians é a aposta de Seedorf para 2027",
-  "summary": "Lucca Caramico, destaque da base do Corinthians, integrará o elenco profissional após se destacar nas categorias inferiores e na seleção brasileira. A jovem promessa busca consolidar seu espaço sob o comando técnico.",
+  "title": "Quarenta e nove lesões: o calvário médico do Corinthians em 2026",
+  "summary": "O Corinthians liderou o ranking de lesões da Série A em 2026 com 49 baixas médicas. Memphis Depay liderou os desfalques individuais com cinco ocorrências.",
   "source": "GE",
-  "text": "Ex-rival e tênis: conheça a nova joia do Timão. Faaala Fiel! O garoto vai treinar com os profissionais. Clarence Seedorf chamou a promessa para a pré-temporada. Lucca Caramico tem apenas dezessete anos de idade. Ele está fora da disputa da Copinha. O jovem se apresenta no CT no dia dois. A trajetória começou dividida com o tênis infantil. Lucca chegou a rebater bola com Rafael Nadal. Depois passou pelas categorias de base do Palmeiras. O Corinthians ofereceu campo e salão juntos. No sub-quinze, ele foi o artilheiro paulista. Em 2026, marcou vinte e dois gols no sub-dezessete. Ainda foi convocado para a seleção brasileira sub-dezessete. Segundo o GE, o contrato vai até outubro de 2029. Seedorf aposta na joia para o Campeonato Paulista. Qual joia da base você quer ver jogando? Comente e siga!",
+  "text": "Quarenta e nove lesões no ano inteiro. Faaala Fiel! O Timão bateu um triste recorde. O clube liderou as baixas na Série A. Foram quarenta e nove problemas médicos registrados. O número subiu pelo segundo ano seguido. Tudo isso jogando menos partidas em 2026. Memphis Depay liderou o departamento médico. O atacante acumulou cinco lesões na temporada. Ele desfalcou a equipe em vinte partidas. A coxa concentrou dezessete ocorrências físicas. Sete atletas passaram por procedimentos cirúrgicos graves. Kayke rompeu o ligamento cruzado em abril. Sete jogadores operados e planejamento em vista. André Jorge assumiu a saúde e performance. Comente se a preparação física precisa mudar!",
   "keywords": [
-    "Lucca Caramico",
+    "lesões",
     "Corinthians",
-    "Seedorf",
-    "base",
-    "profissional",
-    "Paulista",
+    "Memphis Depay",
+    "Gato Mestre",
+    "departamento médico",
+    "Série A",
     "futebol",
-    "2027"
+    "2026"
   ],
   "scenes": [
     {
-      "text": "Ex-rival e tênis: conheça a nova joia do Timão.",
-      "spriteDescription": "Escudo do Corinthians em preto, branco e cinza"
+      "text": "Quarenta e nove lesões no ano inteiro.",
+      "spriteDescription": "Calendário de mesa com anotações em vermelho e rosto em sombra total"
     },
     {
-      "text": "Faaala Fiel! O garoto vai treinar com os profissionais.",
-      "spriteDescription": "Close de mãos segurando uma caneta preta"
+      "text": "Faaala Fiel! O Timão bateu um triste recorde.",
+      "spriteDescription": "Close de mãos segurando o escudo do Corinthians em preto e branco"
     },
     {
-      "text": "Clarence Seedorf chamou a promessa para a pré-temporada.",
-      "spriteDescription": "Prancheta tática de futebol com marcações em preto"
+      "text": "O clube liderou as baixas na Série A.",
+      "spriteDescription": "Grupo de jogadores perfilados olhando sérios para o gramado"
     },
     {
-      "text": "Lucca Caramico tem apenas dezessete anos de idade.",
-      "spriteDescription": "Calendário de mesa mostrando o mês de janeiro"
+      "text": "Foram quarenta e nove problemas médicos registrados.",
+      "spriteDescription": "Prancheta de treinador com diagrama tático e caneta preta"
     },
     {
-      "text": "Ele está fora da disputa da Copinha.",
-      "spriteDescription": "Apito de árbitro de futebol na cor preta"
+      "text": "O número subiu pelo segundo ano seguido.",
+      "spriteDescription": "Gráfico ascendente impresso em folha de papel sulfite branca"
     },
     {
-      "text": "O jovem se apresenta no CT no dia dois.",
-      "spriteDescription": "Relógio de pulso analógico com pulseira escura"
+      "text": "Tudo isso jogando menos partidas em 2026.",
+      "spriteDescription": "Relógio de pulso analógico com pulseira de couro preta"
     },
     {
-      "text": "A trajetória começou dividida com o tênis infantil.",
-      "spriteDescription": "Raquete de tênis antiga em tons neutros"
+      "text": "Memphis Depay liderou o departamento médico.",
+      "spriteDescription": "Memphis Depay com expressão preocupada e rosto em sombra total"
     },
     {
-      "text": "Lucca chegou a rebater bola com Rafael Nadal.",
-      "spriteDescription": "Bola de tênis isolada em estúdio"
+      "text": "O atacante acumulou cinco lesões na temporada.",
+      "spriteDescription": "Camisa dez preta estendida sobre uma mesa de madeira escura"
     },
     {
-      "text": "Depois passou pelas categorias de base do Palmeiras.",
-      "spriteDescription": "Chuteira de campo preta e branca"
+      "text": "Ele desfalcou a equipe em vinte partidas.",
+      "spriteDescription": "Chuteira de futebol preta com travas apoiada na grama"
     },
     {
-      "text": "O Corinthians ofereceu campo e salão juntos.",
-      "spriteDescription": "Contrato de papel em branco com linhas pretas"
+      "text": "A coxa concentrou dezessete ocorrências físicas.",
+      "spriteDescription": "Mão apertando a região da coxa com expressão de dor"
     },
     {
-      "text": "No sub-quinze, ele foi o artilheiro paulista.",
-      "spriteDescription": "Camisa dez preta estendida sem fundo"
+      "text": "Sete atletas passaram por procedimentos cirúrgicos graves.",
+      "spriteDescription": "Maca hospitalar metálica vazia em ambiente neutro"
     },
     {
-      "text": "Em 2026, marcou vinte e dois gols no sub-dezessete.",
-      "spriteDescription": "Rede de traves de futebol em detalhe"
+      "text": "Kayke rompeu o ligamento cruzado em abril.",
+      "spriteDescription": "Joelheira ortopédica preta com hastes metálicas laterais"
     },
     {
-      "text": "Ainda foi convocado para a seleção brasileira sub-dezessete.",
-      "spriteDescription": "Microfone de entrevista com espuma preta"
+      "text": "Sete jogadores operados e planejamento em vista.",
+      "spriteDescription": "Apito esportivo metálico pendurado em cordão preto"
     },
     {
-      "text": "Segundo o GE, o contrato vai até outubro de 2029.",
-      "spriteDescription": "Lucca Caramico rosto em sombra total"
+      "text": "André Jorge assumiu a saúde e performance.",
+      "spriteDescription": "André Jorge com terno escuro e rosto em sombra total"
     },
     {
-      "text": "Seedorf aposta na joia para o Campeonato Paulista.",
-      "spriteDescription": "Grupo de jogadores perfilados perfil lateral"
-    },
-    {
-      "text": "Qual joia da base você quer ver jogando? Comente e siga!",
-      "spriteDescription": "Torcedores com as mãos levantadas na arquibancada"
+      "text": "Comente se a preparação física precisa mudar!",
+      "spriteDescription": "Microfone de mesa preto com suporte articulado"
     }
   ]
 }
