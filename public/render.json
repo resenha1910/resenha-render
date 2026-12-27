@@ -1,78 +1,86 @@
 {
-  "title": "Quem liderou o ranking de participações das Brabas em 2026?",
-  "summary": "Vic Albuquerque foi a jogadora com mais partidas pelo Corinthians feminino em 2026, segundo levantamento do Meu Timão. O ranking geral contabilizou 29 atletas que entraram em campo na temporada.",
+  "title": "Fim do trio GYM e saída de Yuri Alberto do Corinthians",
+  "summary": "Yuri Alberto deixa o Corinthians após acordo por atrasos salariais, encerrando a era do trio GYM. O atacante mira a transferência para o futebol europeu.",
   "source": "GE",
-  "text": "Quem foi a jogadora que mais atuou em 2026? Faaala Fiel! Chegou o ranking oficial das Brabas. Vic Albuquerque liderou o elenco alvinegro na última temporada. A meia-atacante participou de quarenta e seis partidas no ano. Foram treze gols marcados e dez assistências distribuídas. Gabi Zanotti ficou na segunda colocação com quarenta e dois jogos. A camisa dez marcou vinte gols e onze assistências. Jaqueline e Belén Aquino dividiram a terceira posição. O levantamento do Meu Timão reuniu vinte e nove atletas. Tamires apareceu na quinta colocação com trinta e sete partidas. Andressa Alves, Letícia Monteiro e Thaís disputaram trinta e cinco jogos. Duda Sampaio e Gisela Robledo completaram o grupo das dez primeiras. Outras dezoito jogadoras tiveram oportunidades ao longo do ano. Mas Vic Albuquerque teve sua saída confirmada ao fim de 2026. Comente qual foi o destaque do ano e siga o canal.",
+  "text": "O trio GYM chegou ao fim no Corinthians. Faaala Fiel! O camisa nove está de saída. Yuri Alberto fez acordo extrajudicial com o clube. O jogador alegou atrasos nos pagamentos salariais. Ele também cobrou direitos de imagem e FGTS. O novo contrato vai até quatro de janeiro. O destino do atleta agora aponta para a Europa. Mas a história do trio marcou a torcida. Eles livraram o time do rebaixamento em 2024. Foram nove vitórias seguidas na reta final. Em 2025 vieram os títulos de peso. O grupo conquistou o Paulistão e a Copa do Brasil. O aproveitamento total chegou a sessenta e três por cento. Porém em 2026 as lesões atrapalharam o rendimento. Apenas sete partidas juntos em toda a temporada. Garro e Memphis seguem como opções no elenco. Qual atacante deve substituir o camisa nove agora? Deixe o seu comentário e siga o canal.",
   "keywords": [
-    "Vic Albuquerque",
-    "Corinthians feminino",
-    "Meu Timão",
-    "Gabi Zanotti",
-    "futebol feminino",
-    "ranking",
-    "temporada 2026",
-    "jogadoras"
+    "Yuri Alberto",
+    "trio GYM",
+    "Corinthians",
+    "Memphis Depay",
+    "Rodrigo Garro",
+    "saída",
+    "acordo",
+    "Europa"
   ],
   "scenes": [
     {
-      "text": "Quem foi a jogadora que mais atuou em 2026?",
-      "spriteDescription": "Close de mãos segurando uma prancheta tática com escalação"
+      "text": "O trio GYM chegou ao fim no Corinthians.",
+      "spriteDescription": "Escudo do Corinthians em preto, branco e cinza sobre fundo isolado"
     },
     {
-      "text": "Faaala Fiel! Chegou o ranking oficial das Brabas.",
-      "spriteDescription": "Escudo do Corinthians em preto, branco e cinza no centro"
+      "text": "Faaala Fiel! O camisa nove está de saída.",
+      "spriteDescription": "Close de mãos segurando uma caneta preta sobre papel branco"
     },
     {
-      "text": "Vic Albuquerque liderou o elenco alvinegro na última temporada.",
-      "spriteDescription": "Vic Albuquerque rosto em sombra total em pose de jogo"
+      "text": "Yuri Alberto fez acordo extrajudicial com o clube.",
+      "spriteDescription": "Atacante Yuri Alberto com o rosto em sombra total correndo"
     },
     {
-      "text": "A meia-atacante participou de quarenta e seis partidas no ano.",
-      "spriteDescription": "Calendário exibindo o número quarenta e seis destacado"
+      "text": "O jogador alegou atrasos nos pagamentos salariais.",
+      "spriteDescription": "Pilha de notas de dinheiro sobre uma mesa de madeira lisa"
     },
     {
-      "text": "Foram treze gols marcados e dez assistências distribuídas.",
-      "spriteDescription": "Chuteira branca chutando uma bola de futebol em campo"
+      "text": "Ele também cobrou direitos de imagem e FGTS.",
+      "spriteDescription": "Calendário de parede mostrando o mês de janeiro em destaque"
     },
     {
-      "text": "Gabi Zanotti ficou na segunda colocação com quarenta e dois jogos.",
-      "spriteDescription": "Gabi Zanotti rosto em sombra total com braços cruzados"
+      "text": "O novo contrato vai até quatro de janeiro.",
+      "spriteDescription": "Relógio de pulso analógico exibindo ponteiros pretos exatos"
     },
     {
-      "text": "A camisa dez marcou vinte gols e onze assistências.",
-      "spriteDescription": "Camisa de futebol com o número dez estampado no tecido"
+      "text": "O destino do atleta agora aponta para a Europa.",
+      "spriteDescription": "Mapa-múndi impresso em folha de papel sulfite esticada"
     },
     {
-      "text": "Jaqueline e Belén Aquino dividiram a terceira posição.",
-      "spriteDescription": "Duas jogadoras de futebol correndo lado a lado na grama"
+      "text": "Mas a história do trio marcou a torcida.",
+      "spriteDescription": "Grupo de torcedores abraçados celebrando com as mãos erguidas"
     },
     {
-      "text": "O levantamento do Meu Timão reuniu vinte e nove atletas.",
-      "spriteDescription": "Grupo de jogadoras reunidas sorrindo abraçadas"
+      "text": "Eles livraram o time do rebaixamento em 2024.",
+      "spriteDescription": "Técnico gesticulando com a mão aberta diante da linha lateral"
     },
     {
-      "text": "Tamires apareceu na quinta colocação com trinta e sete partidas.",
-      "spriteDescription": "Tamires rosto em sombra total olhando para frente séria"
+      "text": "Foram nove vitórias seguidas na reta final.",
+      "spriteDescription": "Chuteira preta pisando firmemente sobre um gramado verde curto"
     },
     {
-      "text": "Andressa Alves, Letícia Monteiro e Thaís disputaram trinta e cinco jogos.",
-      "spriteDescription": "Três pares de chuteiras alinhados no vestiário"
+      "text": "Em 2025 vieram os títulos de peso.",
+      "spriteDescription": "Taça de campeão dourada brilhando sob luz direta forte"
     },
     {
-      "text": "Duda Sampaio e Gisela Robledo completaram o grupo das dez primeiras.",
-      "spriteDescription": "Relógio de pulso analógico marcando hora exata"
+      "text": "O grupo conquistou o Paulistão e a Copa do Brasil.",
+      "spriteDescription": "Prancheta tática com marcações em tinta azul e vermelha"
     },
     {
-      "text": "Outras dezoito jogadoras tiveram oportunidades ao longo do ano.",
-      "spriteDescription": "Pilha de documentos contratuais assinados na mesa"
+      "text": "O aproveitamento total chegou a sessenta e três por cento.",
+      "spriteDescription": "Apito prateado de metal pendurado em cordão preto esticado"
     },
     {
-      "text": "Mas Vic Albuquerque teve sua saída confirmada ao fim de 2026.",
-      "spriteDescription": "Caneta tinteiro preta assinando um documento em cima da mesa"
+      "text": "Porém em 2026 as lesões atrapalharam o rendimento.",
+      "spriteDescription": "Jogador deitado no gramado com as mãos cobrindo o rosto"
     },
     {
-      "text": "Comente qual foi o destaque do ano e siga o canal.",
-      "spriteDescription": "Microfone de entrevista posicionado para captação de áudio"
+      "text": "Apenas sete partidas juntos em toda a temporada.",
+      "spriteDescription": "Camisa de jogo número dez estendida sobre um banco de madeira"
+    },
+    {
+      "text": "Garro e Memphis seguem como opções no elenco.",
+      "spriteDescription": "Meia Rodrigo Garro com o rosto em sombra total dominando a bola"
+    },
+    {
+      "text": "Qual atacante deve substituir o camisa nove agora? Deixe o seu comentário e siga o canal.",
+      "spriteDescription": "Microfone de entrevista posicionado na vertical com espuma preta"
     }
   ]
 }
