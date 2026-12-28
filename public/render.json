@@ -1,86 +1,74 @@
 {
-  "title": "Fim do trio GYM e saída de Yuri Alberto do Corinthians",
-  "summary": "Yuri Alberto deixa o Corinthians após acordo por atrasos salariais, encerrando a era do trio GYM. O atacante mira a transferência para o futebol europeu.",
+  "title": "Tuma revela bastidores pesados e frustração no Conselho do Corinthians",
+  "summary": "Romeu Tuma Júnior avalia o triênio à frente do Conselho Deliberativo do Corinthians destacando transparência, investigações e a frustração com a política interna do clube.",
   "source": "GE",
-  "text": "O trio GYM chegou ao fim no Corinthians. Faaala Fiel! O camisa nove está de saída. Yuri Alberto fez acordo extrajudicial com o clube. O jogador alegou atrasos nos pagamentos salariais. Ele também cobrou direitos de imagem e FGTS. O novo contrato vai até quatro de janeiro. O destino do atleta agora aponta para a Europa. Mas a história do trio marcou a torcida. Eles livraram o time do rebaixamento em 2024. Foram nove vitórias seguidas na reta final. Em 2025 vieram os títulos de peso. O grupo conquistou o Paulistão e a Copa do Brasil. O aproveitamento total chegou a sessenta e três por cento. Porém em 2026 as lesões atrapalharam o rendimento. Apenas sete partidas juntos em toda a temporada. Garro e Memphis seguem como opções no elenco. Qual atacante deve substituir o camisa nove agora? Deixe o seu comentário e siga o canal.",
+  "text": "Frustrado com tudo no Corinthians! Faaala Fiel! O bicho pegou nos bastidores! Segundo o GE, Tuma abriu o jogo sobre a gestão. Foram vinte e três reuniões em três anos intensos. Ele garantiu que o órgão atuou com total independência. Mas admitiu que a própria família sofreu demais. O ex-delegado disse que a política superou a polícia. Afinal, noventa por cento buscavam apenas interesses escusos. Houve o recorde de expulsões e investigações históricas. Tuma lamentou a tentativa de golpe liderada por Stabile. E confirmou que o ex-presidente pediu reunião com a Caixa. O dirigente ainda criticou a falta de reforma no estatuto. Apesar de tudo, ele vê um futuro forte sem SAF. Deixe seu comentário e siga o canal para mais novidades!",
   "keywords": [
-    "Yuri Alberto",
-    "trio GYM",
+    "Romeu Tuma Júnior",
+    "Conselho Deliberativo",
     "Corinthians",
-    "Memphis Depay",
-    "Rodrigo Garro",
-    "saída",
-    "acordo",
-    "Europa"
+    "Osmar Stabile",
+    "Andrés Sanchez",
+    "Augusto Melo",
+    "estatuto",
+    "gestão"
   ],
   "scenes": [
     {
-      "text": "O trio GYM chegou ao fim no Corinthians.",
-      "spriteDescription": "Escudo do Corinthians em preto, branco e cinza sobre fundo isolado"
+      "text": "Frustrado com tudo no Corinthians!",
+      "spriteDescription": "Romeu Tuma Jr, rosto em sombra total, com as mãos na cabeça"
     },
     {
-      "text": "Faaala Fiel! O camisa nove está de saída.",
-      "spriteDescription": "Close de mãos segurando uma caneta preta sobre papel branco"
+      "text": "Faaala Fiel! O bicho pegou nos bastidores!",
+      "spriteDescription": "Escudo do Corinthians em preto, branco e cinza sobre fundo liso"
     },
     {
-      "text": "Yuri Alberto fez acordo extrajudicial com o clube.",
-      "spriteDescription": "Atacante Yuri Alberto com o rosto em sombra total correndo"
+      "text": "Segundo o GE, Tuma abriu o jogo sobre a gestão.",
+      "spriteDescription": "Microfone de jornalismo com o logotipo da emissora ao lado"
     },
     {
-      "text": "O jogador alegou atrasos nos pagamentos salariais.",
-      "spriteDescription": "Pilha de notas de dinheiro sobre uma mesa de madeira lisa"
+      "text": "Foram vinte e três reuniões em três anos intensos.",
+      "spriteDescription": "Calendário de mesa mostrando o ano com marcações de dias"
     },
     {
-      "text": "Ele também cobrou direitos de imagem e FGTS.",
-      "spriteDescription": "Calendário de parede mostrando o mês de janeiro em destaque"
+      "text": "Ele garantiu que o órgão atuou com total independência.",
+      "spriteDescription": "Prancheta de acrílico transparente com folhas de documentos soltas"
     },
     {
-      "text": "O novo contrato vai até quatro de janeiro.",
-      "spriteDescription": "Relógio de pulso analógico exibindo ponteiros pretos exatos"
+      "text": "Mas admitiu que a própria família sofreu demais.",
+      "spriteDescription": "Close de mãos cruzadas segurando uma aliança de prata"
     },
     {
-      "text": "O destino do atleta agora aponta para a Europa.",
-      "spriteDescription": "Mapa-múndi impresso em folha de papel sulfite esticada"
+      "text": "O ex-delegado disse que a política superou a polícia.",
+      "spriteDescription": "Distintivo metálico prateado repousando sobre uma mesa escura"
     },
     {
-      "text": "Mas a história do trio marcou a torcida.",
-      "spriteDescription": "Grupo de torcedores abraçados celebrando com as mãos erguidas"
+      "text": "Afinal, noventa por cento buscavam apenas interesses escusos.",
+      "spriteDescription": "Pilha grossa de notas de dinheiro enroladas por um elástico"
     },
     {
-      "text": "Eles livraram o time do rebaixamento em 2024.",
-      "spriteDescription": "Técnico gesticulando com a mão aberta diante da linha lateral"
+      "text": "Houve o recorde de expulsões e investigações históricas.",
+      "spriteDescription": "Livro de atas fechado com uma caneta preta em cima"
     },
     {
-      "text": "Foram nove vitórias seguidas na reta final.",
-      "spriteDescription": "Chuteira preta pisando firmemente sobre um gramado verde curto"
+      "text": "Tuma lamentou a tentativa de golpe liderada por Stabile.",
+      "spriteDescription": "Osmar Stabile, rosto em sombra total, apontando o dedo indicador"
     },
     {
-      "text": "Em 2025 vieram os títulos de peso.",
-      "spriteDescription": "Taça de campeão dourada brilhando sob luz direta forte"
+      "text": "E confirmou que o ex-presidente pediu reunião com a Caixa.",
+      "spriteDescription": "Smartphone antigo exibindo uma notificação de chamada perdida"
     },
     {
-      "text": "O grupo conquistou o Paulistão e a Copa do Brasil.",
-      "spriteDescription": "Prancheta tática com marcações em tinta azul e vermelha"
+      "text": "O dirigente ainda criticou a falta de reforma no estatuto.",
+      "spriteDescription": "Página impressa com trechos de leis rasgada ao meio"
     },
     {
-      "text": "O aproveitamento total chegou a sessenta e três por cento.",
-      "spriteDescription": "Apito prateado de metal pendurado em cordão preto esticado"
+      "text": "Apesar de tudo, ele vê um futuro forte sem SAF.",
+      "spriteDescription": "Taça dourada brilhante refletindo a luz ambiente do salão"
     },
     {
-      "text": "Porém em 2026 as lesões atrapalharam o rendimento.",
-      "spriteDescription": "Jogador deitado no gramado com as mãos cobrindo o rosto"
-    },
-    {
-      "text": "Apenas sete partidas juntos em toda a temporada.",
-      "spriteDescription": "Camisa de jogo número dez estendida sobre um banco de madeira"
-    },
-    {
-      "text": "Garro e Memphis seguem como opções no elenco.",
-      "spriteDescription": "Meia Rodrigo Garro com o rosto em sombra total dominando a bola"
-    },
-    {
-      "text": "Qual atacante deve substituir o camisa nove agora? Deixe o seu comentário e siga o canal.",
-      "spriteDescription": "Microfone de entrevista posicionado na vertical com espuma preta"
+      "text": "Deixe seu comentário e siga o canal para mais novidades!",
+      "spriteDescription": "Grupo de torcedores uniformizados com bandeiras erguidas no estádio"
     }
   ]
 }
