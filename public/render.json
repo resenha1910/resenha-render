@@ -1,90 +1,82 @@
 {
-  "title": "Ricardinho comanda primeira reunião no CT do Corinthians!",
-  "summary": "Ricardinho realizou sua primeira reunião com funcionários no CT Joaquim Grava nesta segunda-feira. O clube também oficializou chegadas, saídas e promoções na comissão técnica.",
-  "source": "GE",
-  "text": "Ricardinho reuniu funcionários no CT nesta segunda-feira. Faaala Fiel! Muita mudança nos bastidores do clube. Parte da comissão técnica e profissionais se reapresentaram. Ricardinho terá nova reunião com Seedorf e o elenco. O grupo inicia os preparativos para a temporada 2027. O objetivo é ser alicerce para jogadores e comissão. Novos profissionais chegaram para fortalecer a estrutura funcional. O clube contratou Vinicius Almeida como supervisor de futebol. Rodrigo Bruns assume a nova preparação de goleiros. George Castilhos e Luiz Andrade chegam para preparação física. Walmir Cruz e Guilherme Nascimento foram promovidos da base. Moisés Moura e Yvison Rodrigues também subiram ao profissional. Seis nomes deixam o departamento de futebol do clube. Julio Manso e Mauro da Silva não seguem mais. Marcelo Carpes e Luiz Fernando saem da preparação. Léo Porto, Leandro e Marlon completam as saídas. Segundo o GE, o planejamento para 2027 começou. Comente se você aprova essas mudanças e siga.",
+  "title": "Deoito mudanças no Corinthians para 2027",
+  "summary": "O Corinthians realizou 18 trocas no departamento de futebol em dezembro para a temporada de 2027. A reformulação inclui chegadas, saídas e promoções em vários setores do clube.",
+  "source": "Ge",
+  "text": "Dezoito mudanças drásticas sacodem o Corinthians para 2027. Faaala Fiel! O momento é de faxina geral. O ge detalha a barca no departamento de futebol. Foram dezoito alterações profundas ao longo de dezembro. A reformulação atinge comissão técnica e gestão administrativa. Ricardinho assume o cargo de executivo de futebol. Fernando Alba chega como novo diretor estatutário. André Jorge comanda agora a Saúde e Performance. Vinicius Almeida assume a supervisão do futebol profissional. Rodrigo Bruns e outros chegam para preparar goleiros. Quatro profissionais subiram direto das categorias de base. Sete funcionários deixaram o clube em definitivo. Mauro da Silva saiu após dezenove anos de casa. O planejamento visa a temporada do ano de 2027. O torcedor aprova essa faxina geral no CT? Deixe sua opinião e siga o Resenha 1910!",
   "keywords": [
-    "Ricardinho",
     "Corinthians",
-    "Seedorf",
-    "CT Joaquim Grava",
-    "Vinicius Almeida",
+    "Ricardinho",
     "futebol",
-    "comissão técnica",
-    "temporada"
+    "2027",
+    "reforma",
+    "Napoli",
+    "André",
+    "diretoria"
   ],
   "scenes": [
     {
-      "text": "Ricardinho reuniu funcionários no CT nesta segunda-feira.",
-      "spriteDescription": "Executivo de futebol Ricardinho rosto em sombra total"
+      "text": "Dezoito mudanças drásticas sacodem o Corinthians para 2027.",
+      "spriteDescription": "Número dezoito brilhando em placa de metal polido"
     },
     {
-      "text": "Faaala Fiel! Muita mudança nos bastidores do clube.",
-      "spriteDescription": "Torcedor corinthiano com camisa preta e branca de costas"
+      "text": "Faaala Fiel! O momento é de faxina geral.",
+      "spriteDescription": "Mãos de torcedor segurando escudo do Corinthians"
     },
     {
-      "text": "Parte da comissão técnica e profissionais se reapresentaram.",
-      "spriteDescription": "Prancheta de treinador com jogadas em campo cinza"
+      "text": "O ge detalha a barca no departamento de futebol.",
+      "spriteDescription": "Microfone de jornalismo posicionado em cima de mesa"
     },
     {
-      "text": "Ricardinho terá nova reunião com Seedorf e o elenco.",
-      "spriteDescription": "Técnico Seedorf rosto em sombra total em perfil sério"
+      "text": "Foram dezoito alterações profundas ao longo de dezembro.",
+      "spriteDescription": "Calendário de mesa mostrando o último mês do ano"
     },
     {
-      "text": "O grupo inicia os preparativos para a temporada 2027.",
-      "spriteDescription": "Calendário de parede com datas marcadas a caneta"
+      "text": "A reformulação atinge comissão técnica e gestão administrativa.",
+      "spriteDescription": "Prancheta tática de treinador com imãs pretos"
     },
     {
-      "text": "O objetivo é ser alicerce para jogadores e comissão.",
-      "spriteDescription": "Escudo do Corinthians estilizado em preto e cinza"
+      "text": "Ricardinho assume o cargo de executivo de futebol.",
+      "spriteDescription": "Ricardinho rosto em sombra total assinando documento"
     },
     {
-      "text": "Novos profissionais chegaram para fortalecer a estrutura funcional.",
-      "spriteDescription": "Microfone preto apoiado sobre mesa de madeira"
+      "text": "Fernando Alba chega como novo diretor estatutário.",
+      "spriteDescription": "Contrato impresso com carimbo oficial da diretoria"
     },
     {
-      "text": "O clube contratou Vinicius Almeida como supervisor de futebol.",
-      "spriteDescription": "Contrato de trabalho impresso com assinatura no rodapé"
+      "text": "André Jorge comanda agora a Saúde e Performance.",
+      "spriteDescription": "Maca hospitalar vazia em ambiente iluminado"
     },
     {
-      "text": "Rodrigo Bruns assume a nova preparação de goleiros.",
-      "spriteDescription": "Par de luvas de goleiro profissional em tom escuro"
+      "text": "Vinicius Almeida assume a supervisão do futebol profissional.",
+      "spriteDescription": "Crachá de identificação corporativa pendurado em cordão"
     },
     {
-      "text": "George Castilhos e Luiz Andrade chegam para preparação física.",
-      "spriteDescription": "Cronômetro digital analógico com visor luminoso aceso"
+      "text": "Rodrigo Bruns e outros chegam para preparar goleiros.",
+      "spriteDescription": "Luvas de goleiro apoiadas sobre a grama sintética"
     },
     {
-      "text": "Walmir Cruz e Guilherme Nascimento foram promovidos da base.",
-      "spriteDescription": "Crachá de identificação corporativa preso em cordão cinza"
+      "text": "Quatro profissionais subiram direto das categorias de base.",
+      "spriteDescription": "Escada de metal com degraus iluminados por baixo"
     },
     {
-      "text": "Moisés Moura e Yvison Rodrigues também subiram ao profissional.",
-      "spriteDescription": "Notebook aberto exibindo gráficos estatísticos na tela"
+      "text": "Sete funcionários deixaram o clube em definitivo.",
+      "spriteDescription": "Pilha de papéis rasgados dentro de lixeira"
     },
     {
-      "text": "Seis nomes deixam o departamento de futebol do clube.",
-      "spriteDescription": "Caneta tinteiro metálica sobre folhas de papel soltas"
+      "text": "Mauro da Silva saiu após dezenove anos de casa.",
+      "spriteDescription": "Mauro da Silva rosto em sombra total olhando o relógio"
     },
     {
-      "text": "Julio Manso e Mauro da Silva não seguem mais.",
-      "spriteDescription": "Relógio de pulso analógico com pulseira de couro preto"
+      "text": "O planejamento visa a temporada do ano de 2027.",
+      "spriteDescription": "Relógio de pulso analógico marcando meia-noite"
     },
     {
-      "text": "Marcelo Carpes e Luiz Fernando saem da preparação.",
-      "spriteDescription": "Apito esportivo metálico pendurado em cordão cinza"
+      "text": "O torcedor aprova essa faxina geral no CT?",
+      "spriteDescription": "Smartphone exibindo tela de comentários com dúvidas"
     },
     {
-      "text": "Léo Porto, Leandro e Marlon completam as saídas.",
-      "spriteDescription": "Maca de atendimento médico esportivo vazia e esticada"
-    },
-    {
-      "text": "Segundo o GE, o planejamento para 2027 começou.",
-      "spriteDescription": "Celular moderno exibindo portal de notícias esportivas"
-    },
-    {
-      "text": "Comente se você aprova essas mudanças e siga.",
-      "spriteDescription": "Mão segurando smartphone com tela de comentários visíveis"
+      "text": "Deixe sua opinião e siga o Resenha 1910!",
+      "spriteDescription": "Botão de inscrição animado com setas apontando"
     }
   ]
 }
