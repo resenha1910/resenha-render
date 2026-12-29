@@ -1,82 +1,86 @@
 {
-  "title": "Deoito mudanças no Corinthians para 2027",
-  "summary": "O Corinthians realizou 18 trocas no departamento de futebol em dezembro para a temporada de 2027. A reformulação inclui chegadas, saídas e promoções em vários setores do clube.",
-  "source": "Ge",
-  "text": "Dezoito mudanças drásticas sacodem o Corinthians para 2027. Faaala Fiel! O momento é de faxina geral. O ge detalha a barca no departamento de futebol. Foram dezoito alterações profundas ao longo de dezembro. A reformulação atinge comissão técnica e gestão administrativa. Ricardinho assume o cargo de executivo de futebol. Fernando Alba chega como novo diretor estatutário. André Jorge comanda agora a Saúde e Performance. Vinicius Almeida assume a supervisão do futebol profissional. Rodrigo Bruns e outros chegam para preparar goleiros. Quatro profissionais subiram direto das categorias de base. Sete funcionários deixaram o clube em definitivo. Mauro da Silva saiu após dezenove anos de casa. O planejamento visa a temporada do ano de 2027. O torcedor aprova essa faxina geral no CT? Deixe sua opinião e siga o Resenha 1910!",
+  "title": "Presidente do Corinthians contesta auditoria sobre supostos desvios de materiais",
+  "summary": "Armando Mendonça negou desvio de materiais esportivos do Corinthians em entrevista. Ele apontou erros em auditoria interna e criticou a demora da Justiça.",
+  "source": "GE",
+  "text": "Eu não desviei material do clube agora. Faaala Fiel! O bicho tá pegando nos bastidores. O presidente Armando Mendonça abriu o jogo hoje. Ele contestou a auditoria interna sobre os materiais. O caso investiga o sumiço de itens esportivos. Armando responde na justiça mas nega todas acusações. Segundo ele as requisições foram atribuídas errado. Sua função era apenas liberar os produtos oficiais. O dirigente apresentou documentos para provar inconsistências. O auditor ignorou os protestos da defesa apresentados. A auditoria foi feita por funcionário interno especialista. Faltou uma empresa especializada em auditoria de materiais. Armando afirmou que o trabalho teve motivação política. Ele lamentou que o processo judicial continue aberto. O Ministério Público demorou trinta dias para manifestar. A decisão judicial ficou para o próximo ano. Você acredita na inocência do nosso presidente agora?",
   "keywords": [
+    "Armando Mendonça",
     "Corinthians",
-    "Ricardinho",
+    "auditoria",
+    "materiais",
+    "investigação",
+    "desvio",
     "futebol",
-    "2027",
-    "reforma",
-    "Napoli",
-    "André",
-    "diretoria"
+    "presidente"
   ],
   "scenes": [
     {
-      "text": "Dezoito mudanças drásticas sacodem o Corinthians para 2027.",
-      "spriteDescription": "Número dezoito brilhando em placa de metal polido"
+      "text": "Eu não desviei material do clube agora.",
+      "spriteDescription": "Escudo do Corinthians em preto, branco e cinza"
     },
     {
-      "text": "Faaala Fiel! O momento é de faxina geral.",
-      "spriteDescription": "Mãos de torcedor segurando escudo do Corinthians"
+      "text": "Faaala Fiel! O bicho tá pegando nos bastidores.",
+      "spriteDescription": "Microfone moderno em base de metal"
     },
     {
-      "text": "O ge detalha a barca no departamento de futebol.",
-      "spriteDescription": "Microfone de jornalismo posicionado em cima de mesa"
+      "text": "O presidente Armando Mendonça abriu o jogo hoje.",
+      "spriteDescription": "Armando Mendonça com rosto em sombra total"
     },
     {
-      "text": "Foram dezoito alterações profundas ao longo de dezembro.",
-      "spriteDescription": "Calendário de mesa mostrando o último mês do ano"
+      "text": "Ele contestou a auditoria interna sobre os materiais.",
+      "spriteDescription": "Prancheta preta com folhas de papel"
     },
     {
-      "text": "A reformulação atinge comissão técnica e gestão administrativa.",
-      "spriteDescription": "Prancheta tática de treinador com imãs pretos"
+      "text": "O caso investiga o sumiço de itens esportivos.",
+      "spriteDescription": "Camisa preta dobrada sobre mesa lisa"
     },
     {
-      "text": "Ricardinho assume o cargo de executivo de futebol.",
-      "spriteDescription": "Ricardinho rosto em sombra total assinando documento"
+      "text": "Armando responde na justiça mas nega todas acusações.",
+      "spriteDescription": "Martelo de juiz em madeira escura"
     },
     {
-      "text": "Fernando Alba chega como novo diretor estatutário.",
-      "spriteDescription": "Contrato impresso com carimbo oficial da diretoria"
+      "text": "Segundo ele as requisições foram atribuídas errado.",
+      "spriteDescription": "Caneta tinteiro preta destampada"
     },
     {
-      "text": "André Jorge comanda agora a Saúde e Performance.",
-      "spriteDescription": "Maca hospitalar vazia em ambiente iluminado"
+      "text": "Sua função era apenas liberar os produtos oficiais.",
+      "spriteDescription": "Chuteira preta de sola travada"
     },
     {
-      "text": "Vinicius Almeida assume a supervisão do futebol profissional.",
-      "spriteDescription": "Crachá de identificação corporativa pendurado em cordão"
+      "text": "O dirigente apresentou documentos para provar inconsistências.",
+      "spriteDescription": "Pilha grossa de papéis timbrados"
     },
     {
-      "text": "Rodrigo Bruns e outros chegam para preparar goleiros.",
-      "spriteDescription": "Luvas de goleiro apoiadas sobre a grama sintética"
+      "text": "O auditor ignorou os protestos da defesa apresentados.",
+      "spriteDescription": "Óculos de grau com armação preta"
     },
     {
-      "text": "Quatro profissionais subiram direto das categorias de base.",
-      "spriteDescription": "Escada de metal com degraus iluminados por baixo"
+      "text": "A auditoria foi feita por funcionário interno especialista.",
+      "spriteDescription": "Teclado mecânico de computador preto"
     },
     {
-      "text": "Sete funcionários deixaram o clube em definitivo.",
-      "spriteDescription": "Pilha de papéis rasgados dentro de lixeira"
+      "text": "Faltou uma empresa especializada em auditoria de materiais.",
+      "spriteDescription": "Calculadora de mesa preta e cinza"
     },
     {
-      "text": "Mauro da Silva saiu após dezenove anos de casa.",
-      "spriteDescription": "Mauro da Silva rosto em sombra total olhando o relógio"
+      "text": "Armando afirmou que o trabalho teve motivação política.",
+      "spriteDescription": "Urna de votação preta lacrada"
     },
     {
-      "text": "O planejamento visa a temporada do ano de 2027.",
-      "spriteDescription": "Relógio de pulso analógico marcando meia-noite"
+      "text": "Ele lamentou que o processo judicial continue aberto.",
+      "spriteDescription": "Relógio de pulso com pulseira preta"
     },
     {
-      "text": "O torcedor aprova essa faxina geral no CT?",
-      "spriteDescription": "Smartphone exibindo tela de comentários com dúvidas"
+      "text": "O Ministério Público demorou trinta dias para manifestar.",
+      "spriteDescription": "Calendário de mesa com folhas pretas"
     },
     {
-      "text": "Deixe sua opinião e siga o Resenha 1910!",
-      "spriteDescription": "Botão de inscrição animado com setas apontando"
+      "text": "A decisão judicial ficou para o próximo ano.",
+      "spriteDescription": "Porta de madeira fechada com tranca"
+    },
+    {
+      "text": "Você acredita na inocência do nosso presidente agora?",
+      "spriteDescription": "Escudo do Corinthians em preto, branco e cinza"
     }
   ]
 }
